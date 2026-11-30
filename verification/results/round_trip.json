@@ -1,0 +1,31 @@
+{
+ "records": {
+  "combined": {
+   "rows": 143,
+   "fields": 2002,
+   "preserved": 2002,
+   "mismatches": [],
+   "matches_stored_csv": true
+  },
+  "time_motion": {
+   "rows": 94,
+   "fields": 1316,
+   "preserved": 1316,
+   "mismatches": [],
+   "matches_stored_csv": true
+  },
+  "technical_tactical": {
+   "rows": 125,
+   "fields": 1750,
+   "preserved": 1750,
+   "mismatches": [],
+   "matches_stored_csv": true,
+   "absent_durations": [
+    125,
+    125
+   ]
+  }
+ },
+ "fields": 5068,
+ "preserved": 5068
+}

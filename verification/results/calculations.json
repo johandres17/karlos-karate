@@ -1,0 +1,21 @@
+{
+ "records": {
+  "combined": {
+   "checks": 1144,
+   "reproduced": 1144,
+   "differences": []
+  },
+  "time_motion": {
+   "checks": 116,
+   "reproduced": 116,
+   "differences": []
+  },
+  "technical_tactical": {
+   "checks": 46,
+   "reproduced": 46,
+   "differences": []
+  }
+ },
+ "values": 1306,
+ "reproduced": 1306
+}
