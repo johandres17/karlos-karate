@@ -1,0 +1,133 @@
+{
+ "environment": {
+  "python": "3.14.5",
+  "opencv": "4.13.0",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+ },
+ "videos": {
+  "Video_01": {
+   "measured": true,
+   "variable": false,
+   "jumps_at_risk": false,
+   "method": "packets",
+   "seconds": 0.04026279097888619,
+   "frames_measured": 6213,
+   "frames_announced": 6213,
+   "fps": 29.97002997002997,
+   "displaced_frames": 0,
+   "key_frames": 25,
+   "displaced_key_frames": 0,
+   "largest_difference_s": 5.684341886080802e-14,
+   "by_decoding": {
+    "frames_measured": 6213,
+    "frames_announced": 6213,
+    "fps": 29.97002997002997,
+    "displaced_frames": 0,
+    "key_frames": 25,
+    "displaced_key_frames": 0,
+    "largest_difference_s": 5.684341886080802e-14
+   },
+   "both_methods_agree": true,
+   "ffprobe": {
+    "codec_name": "h264",
+    "r_frame_rate": "30000/1001",
+    "avg_frame_rate": "30000/1001"
+   }
+  },
+  "Video_02": {
+   "measured": true,
+   "variable": false,
+   "jumps_at_risk": false,
+   "method": "packets",
+   "seconds": 0.03925699999672361,
+   "frames_measured": 6061,
+   "frames_announced": 6061,
+   "fps": 29.97002997002997,
+   "displaced_frames": 0,
+   "key_frames": 25,
+   "displaced_key_frames": 0,
+   "largest_difference_s": 5.684341886080802e-14,
+   "by_decoding": {
+    "frames_measured": 6061,
+    "frames_announced": 6061,
+    "fps": 29.97002997002997,
+    "displaced_frames": 0,
+    "key_frames": 25,
+    "displaced_key_frames": 0,
+    "largest_difference_s": 5.684341886080802e-14
+   },
+   "both_methods_agree": true,
+   "ffprobe": {
+    "codec_name": "h264",
+    "r_frame_rate": "30000/1001",
+    "avg_frame_rate": "30000/1001"
+   }
+  },
+  "Video_03": {
+   "measured": true,
+   "variable": false,
+   "jumps_at_risk": false,
+   "method": "packets",
+   "seconds": 0.03885345801245421,
+   "frames_measured": 6213,
+   "frames_announced": 6213,
+   "fps": 29.97002997002997,
+   "displaced_frames": 0,
+   "key_frames": 25,
+   "displaced_key_frames": 0,
+   "largest_difference_s": 5.684341886080802e-14,
+   "by_decoding": {
+    "frames_measured": 6213,
+    "frames_announced": 6213,
+    "fps": 29.97002997002997,
+    "displaced_frames": 0,
+    "key_frames": 25,
+    "displaced_key_frames": 0,
+    "largest_difference_s": 5.684341886080802e-14
+   },
+   "both_methods_agree": true,
+   "ffprobe": {
+    "codec_name": "h264",
+    "r_frame_rate": "30000/1001",
+    "avg_frame_rate": "30000/1001"
+   }
+  },
+  "Video_04": {
+   "measured": true,
+   "variable": false,
+   "jumps_at_risk": false,
+   "method": "packets",
+   "seconds": 0.03891883298638277,
+   "frames_measured": 6061,
+   "frames_announced": 6061,
+   "fps": 29.97002997002997,
+   "displaced_frames": 0,
+   "key_frames": 25,
+   "displaced_key_frames": 0,
+   "largest_difference_s": 5.684341886080802e-14,
+   "by_decoding": {
+    "frames_measured": 6061,
+    "frames_announced": 6061,
+    "fps": 29.97002997002997,
+    "displaced_frames": 0,
+    "key_frames": 25,
+    "displaced_key_frames": 0,
+    "largest_difference_s": 5.684341886080802e-14
+   },
+   "both_methods_agree": true,
+   "ffprobe": {
+    "codec_name": "h264",
+    "r_frame_rate": "30000/1001",
+    "avg_frame_rate": "30000/1001"
+   }
+  }
+ },
+ "total": {
+  "videos": 4,
+  "constant": 4,
+  "variable": [],
+  "not_measured": [],
+  "methods_disagree": []
+ }
+}

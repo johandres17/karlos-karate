@@ -1,0 +1,190 @@
+from __future__ import annotations
+
+import ast
+import re
+from pathlib import Path
+
+SRC = Path(__file__).resolve().parents[2]
+ANOTADOR = SRC / "karlos_core"
+
+FUERA_DEL_NUCLEO = ("karlos_karate", "karlos_salidas", "karlos_taekwondo", "karlos_boxing",
+                   "karlos_kickboxing", "karlos_libre", "karlos_ediciones")
+
+PENDIENTES: set[tuple[str, str]] = set()
+
+MUDADOS = {
+    "config/karate_config": "karate_config",
+    "models/guided_tree": "guided_tree",
+    "controllers/libro_combate": "libro_combate",
+    "controllers/export_manager": "export_manager",
+}
+
+RAMAS_POR_DEPORTE = {
+    "karlos_core.controllers.anotador.anotacion": 0,
+    "karlos_core.views.annotation_panel": 0,
+}
+
+LITERALES_AKA_AO = {
+    "karlos_core.controllers.anotador.anotacion": 2,
+    "karlos_core.controllers.anotador.exportacion": 1,
+    "karlos_core.controllers.anotador.sesiones": 7,
+    "karlos_core.controllers.fight_session_controller": 9,
+    "karlos_core.models.technique": 2,
+    "karlos_core.utils.config_loader": 2,
+    "karlos_core.views.annotation_panel": 6,
+    "karlos_core.views.annotations_table": 5,
+    "karlos_core.views.detail_popup": 4,
+    "karlos_core.views.edit_annotation_popup": 3,
+    "karlos_core.views.fight_end_popup": 4,
+    "karlos_core.views.log_compacto": 6,
+    "karlos_core.views.project_hub": 8,
+    "karlos_core.views.referee_stop_popup": 1,
+    "karlos_core.views.timeline_overlay": 6,
+    "karlos_core.views.video_panel": 1,
+    "karlos_core.views.zoom_bar": 2,
+}
+
+
+def _nombre(fichero: Path) -> str:
+    partes = list(fichero.relative_to(SRC).with_suffix("").parts)
+    if partes[-1] == "__init__":
+        partes.pop()
+    return ".".join(partes)
+
+
+def _importa(fichero: Path) -> set[str]:
+    yo = _nombre(fichero)
+    paquete = yo if fichero.name == "__init__.py" else yo.rpartition(".")[0]
+    salida = set()
+    for n in ast.walk(ast.parse(fichero.read_text(encoding="utf-8"))):
+        if isinstance(n, ast.Import):
+            salida.update(a.name for a in n.names)
+        elif isinstance(n, ast.ImportFrom):
+            base = n.module or ""
+            if n.level:
+                raiz = paquete.split(".")
+                raiz = raiz[:len(raiz) - (n.level - 1)]
+                base = ".".join(raiz + ([base] if base else []))
+            salida.add(base)
+            salida.update(f"{base}.{a.name}" for a in n.names)
+    return salida
+
+
+def _modulos(raiz: Path):
+    for f in sorted(raiz.rglob("*.py")):
+        if "tests" not in f.relative_to(SRC).parts:
+            yield _nombre(f), f
+
+
+def _es_de_fuera(modulo: str) -> bool:
+    return modulo.split(".")[0] in FUERA_DEL_NUCLEO
+
+
+def _violaciones() -> set[tuple[str, str]]:
+    salida = set()
+    for yo, f in _modulos(ANOTADOR):
+        for m in _importa(f):
+            if _es_de_fuera(m):
+                salida.add((yo, m))
+    return salida
+
+
+CONTRATO = {"karlos_core.deporte", "karlos_core.catalogo", "karlos_core.formato"}
+DEPENDENCIAS_DEL_CONTRATO = CONTRATO | {"karlos_core.identidad"}
+
+
+def test_el_contrato_no_depende_del_resto_del_programa():
+    malas = {(yo, m) for yo, f in _modulos(ANOTADOR) if yo in CONTRATO for m in _importa(f)
+             if m.split(".")[0] in ("karlos_core", *FUERA_DEL_NUCLEO)
+             and m != "karlos_core" and m not in DEPENDENCIAS_DEL_CONTRATO
+             and m.rpartition(".")[0] not in DEPENDENCIAS_DEL_CONTRATO}
+    assert not malas
+
+
+def test_ninguna_importacion_nueva_del_karate_en_el_nucleo():
+    nuevas = _violaciones() - PENDIENTES
+    assert not nuevas
+
+
+def test_la_lista_de_pendientes_dice_la_verdad():
+    resueltas = PENDIENTES - _violaciones()
+    assert not resueltas
+
+
+def test_el_nucleo_no_registra_deportes_por_su_cuenta():
+    llamadas = []
+    for yo, f in _modulos(ANOTADOR):
+        if yo in ("karlos_core.catalogo", "karlos_core.identidad"):
+            continue
+        for n in ast.walk(ast.parse(f.read_text(encoding="utf-8"))):
+            if not (isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)):
+                continue
+            receptor = n.func.value.id if isinstance(n.func.value, ast.Name) else ""
+            if n.func.attr in ("registrar_en", "poner_en_marcha") or (
+                    n.func.attr == "registrar" and receptor in ("catalogo", "CATALOGO")):
+                llamadas.append(f"{yo}:{n.lineno}")
+    assert not llamadas
+
+
+def _literales_aka_ao(fichero: Path) -> int:
+    arbol = ast.parse(fichero.read_text(encoding="utf-8"))
+    docs = {id(n.body[0].value) for n in ast.walk(arbol)
+            if isinstance(n, (ast.Module, ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef))
+            and n.body and isinstance(n.body[0], ast.Expr)
+            and isinstance(getattr(n.body[0], "value", None), ast.Constant)}
+    return sum(1 for n in ast.walk(arbol)
+               if isinstance(n, ast.Constant) and isinstance(n.value, str)
+               and id(n) not in docs and re.search(r"\b(AKA|AO)\b", n.value))
+
+
+def test_los_aka_ao_escritos_a_mano_solo_bajan():
+    actual = {}
+    for yo, f in _modulos(ANOTADOR):
+        if yo == "karlos_core.formato":
+            continue
+        n = _literales_aka_ao(f)
+        if n:
+            actual[yo] = n
+    suben = {m: (LITERALES_AKA_AO.get(m, 0), n) for m, n in actual.items()
+             if n > LITERALES_AKA_AO.get(m, 0)}
+    assert not suben
+    bajan = {m: (n, actual.get(m, 0)) for m, n in LITERALES_AKA_AO.items()
+             if actual.get(m, 0) < n}
+    assert not bajan
+
+
+def test_el_karate_vive_en_su_paquete():
+    for viejo, nuevo in MUDADOS.items():
+        assert not (ANOTADOR / f"{viejo}.py").exists()
+        paquete = "karlos_karate" if nuevo in ("karate_config", "guided_tree") else "karlos_salidas"
+        assert (SRC / paquete / f"{nuevo}.py").exists()
+
+
+def _ramas_por_deporte(fichero: Path) -> int:
+    deportes = {"karate", "kickboxing", "taekwondo", "box"}
+
+    def nombra(n) -> bool:
+        if isinstance(n, ast.Constant):
+            return n.value in deportes
+        if isinstance(n, (ast.Tuple, ast.List, ast.Set)):
+            return any(isinstance(e, ast.Constant) and e.value in deportes for e in n.elts)
+        return False
+
+    return sum(1 for n in ast.walk(ast.parse(fichero.read_text(encoding="utf-8")))
+               if isinstance(n, ast.Compare)
+               and any(isinstance(o, (ast.Eq, ast.NotEq, ast.In, ast.NotIn)) for o in n.ops)
+               and any(nombra(x) for x in (n.left, *n.comparators)))
+
+
+def test_las_ramas_por_deporte_del_nucleo_solo_bajan():
+    actual = {}
+    for yo, f in _modulos(ANOTADOR):
+        n = _ramas_por_deporte(f)
+        if n:
+            actual[yo] = n
+    suben = {m: (RAMAS_POR_DEPORTE.get(m, 0), n) for m, n in actual.items()
+             if n > RAMAS_POR_DEPORTE.get(m, 0)}
+    assert not suben
+    bajan = {m: (n, actual.get(m, 0)) for m, n in RAMAS_POR_DEPORTE.items()
+             if actual.get(m, 0) < n}
+    assert not bajan

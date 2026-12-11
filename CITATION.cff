@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Karlos"
+version: "1.0.1"
+date-released: "2026-12-11"
+license: AGPL-3.0-only
+repository-code: "https://github.com/johandres17/karlos-karate"
+authors:
+  - family-names: Robalino
+    given-names: Johan
+    affiliation: "Centre of Research, Education, Innovation and Intervention in Sport (CIFI2D), Faculty of Sport, University of Porto; Porto Biomechanics Laboratory (LABIOMEP), University of Porto"
+  - family-names: Parolini
+    given-names: Franciele
+    affiliation: "Escola Superior de Saúde Norte da Cruz Vermelha Portuguesa (ESS Norte CVP)"
+  - family-names: Ferreira
+    given-names: Jacielle Carolina
+    affiliation: "Postgraduate Program in Physical Education, Federal University of Mato Grosso"
+  - family-names: Vilas-Boas
+    given-names: João Paulo
+    affiliation: "Centre of Research, Education, Innovation and Intervention in Sport (CIFI2D), Faculty of Sport, University of Porto; Porto Biomechanics Laboratory (LABIOMEP), University of Porto"

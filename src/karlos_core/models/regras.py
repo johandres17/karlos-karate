@@ -1,0 +1,9 @@
+from __future__ import annotations
+
+TANDA_S = 1.5
+FINTA_MIN_REFERENCIA = 8
+ESQUIVA_JANELA_S = 1.0
+
+CATEGORIAS_EN_PAUSA = ("PENALTY", "REFEREE STOP")
+
+

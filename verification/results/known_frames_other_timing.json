@@ -1,0 +1,395 @@
+{
+ "environment": {
+  "python": "3.14.5",
+  "opencv": "4.13.0",
+  "pyside6": "6.11.1",
+  "numpy": "2.4.6",
+  "machine": "arm64",
+  "system": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "seed": 20260929,
+  "direct_seek_seed": 20261207,
+  "ffmpeg": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers"
+ },
+ "clips": {
+  "h264_jitter_720p": {
+   "frames_reported": 6000,
+   "fps_reported": 29.968792497412693,
+   "width": 1280,
+   "height": 720,
+   "requests": {
+    "total": 2625,
+    "correct": 2625,
+    "reported_as_requested": 2625,
+    "by_kind": {
+     "seek": {
+      "n": 75,
+      "correct": 75
+     },
+     "forward_step": {
+      "n": 325,
+      "correct": 325
+     },
+     "backward_step": {
+      "n": 625,
+      "correct": 625
+     },
+     "playback": {
+      "n": 300,
+      "correct": 300
+     },
+     "backward_step_after_playback": {
+      "n": 50,
+      "correct": 50
+     },
+     "forward_step_after_playback": {
+      "n": 50,
+      "correct": 50
+     },
+     "backward_step_sweep": {
+      "n": 600,
+      "correct": 600
+     },
+     "forward_step_sweep": {
+      "n": 600,
+      "correct": 600
+     }
+    },
+    "offsets_of_the_failures": {}
+   },
+   "sequential": {
+    "opencv": {
+     "frames": 6000,
+     "correct": 6000
+    },
+    "ffmpeg": {
+     "frames": 6000,
+     "correct": 6000
+    }
+   },
+   "timing": {
+    "measured": true,
+    "flagged": false,
+    "method": "packets",
+    "frames_measured": 6000,
+    "displaced_frames": 0,
+    "key_frames": 24,
+    "displaced_key_frames": 0,
+    "largest_difference_s": 0.013178044444458692,
+    "agrees_with_ffprobe": true,
+    "packets_from_ffprobe": 6000,
+    "displaced_frames_from_ffprobe": 0,
+    "displaced_key_frames_from_ffprobe": 0,
+    "largest_difference_s_from_ffprobe": 0.013177600000005896,
+    "mean_difference_s_from_ffprobe": 0.00489283220741099
+   },
+   "direct_seeks": {
+    "total": 600,
+    "reported_as_requested": 600,
+    "offsets": {
+     "0": 600
+    },
+    "predicted_offsets": {
+     "0": 600
+    },
+    "prediction_agrees": 600
+   },
+   "seconds": 41.0
+  },
+  "h264_vfr2_720p": {
+   "frames_reported": 6000,
+   "fps_reported": 28.94256877839688,
+   "width": 1280,
+   "height": 720,
+   "requests": {
+    "total": 2625,
+    "correct": 810,
+    "reported_as_requested": 2625,
+    "by_kind": {
+     "seek": {
+      "n": 75,
+      "correct": 30
+     },
+     "forward_step": {
+      "n": 325,
+      "correct": 160
+     },
+     "backward_step": {
+      "n": 625,
+      "correct": 340
+     },
+     "playback": {
+      "n": 300,
+      "correct": 120
+     },
+     "backward_step_after_playback": {
+      "n": 50,
+      "correct": 20
+     },
+     "forward_step_after_playback": {
+      "n": 50,
+      "correct": 20
+     },
+     "backward_step_sweep": {
+      "n": 600,
+      "correct": 120
+     },
+     "forward_step_sweep": {
+      "n": 600,
+      "correct": 0
+     }
+    },
+    "offsets_of_the_failures": {
+     "-1": 100,
+     "-2": 307,
+     "1": 1405,
+     "2": 3
+    }
+   },
+   "sequential": {
+    "opencv": {
+     "frames": 6000,
+     "correct": 6000
+    },
+    "ffmpeg": {
+     "frames": 6000,
+     "correct": 6000
+    }
+   },
+   "timing": {
+    "measured": true,
+    "flagged": true,
+    "method": "packets",
+    "frames_measured": 6000,
+    "displaced_frames": 3754,
+    "key_frames": 24,
+    "displaced_key_frames": 14,
+    "largest_difference_s": 0.0941607333333323,
+    "agrees_with_ffprobe": true,
+    "packets_from_ffprobe": 6000,
+    "displaced_frames_from_ffprobe": 3754,
+    "displaced_key_frames_from_ffprobe": 14,
+    "largest_difference_s_from_ffprobe": 0.09416106666666746,
+    "mean_difference_s_from_ffprobe": 0.02685638622222145
+   },
+   "direct_seeks": {
+    "total": 600,
+    "reported_as_requested": 600,
+    "offsets": {
+     "-1": 72,
+     "-2": 57,
+     "0": 249,
+     "1": 195,
+     "2": 27
+    },
+    "predicted_offsets": {
+     "-1": 72,
+     "-2": 57,
+     "0": 249,
+     "1": 195,
+     "2": 27
+    },
+    "prediction_agrees": 600
+   },
+   "seconds": 41.4
+  },
+  "hevc_jitter_720p": {
+   "frames_reported": 6000,
+   "fps_reported": 29.968792497412693,
+   "width": 1280,
+   "height": 720,
+   "requests": {
+    "total": 2625,
+    "correct": 2625,
+    "reported_as_requested": 2625,
+    "by_kind": {
+     "seek": {
+      "n": 75,
+      "correct": 75
+     },
+     "forward_step": {
+      "n": 325,
+      "correct": 325
+     },
+     "backward_step": {
+      "n": 625,
+      "correct": 625
+     },
+     "playback": {
+      "n": 300,
+      "correct": 300
+     },
+     "backward_step_after_playback": {
+      "n": 50,
+      "correct": 50
+     },
+     "forward_step_after_playback": {
+      "n": 50,
+      "correct": 50
+     },
+     "backward_step_sweep": {
+      "n": 600,
+      "correct": 600
+     },
+     "forward_step_sweep": {
+      "n": 600,
+      "correct": 600
+     }
+    },
+    "offsets_of_the_failures": {}
+   },
+   "sequential": {
+    "opencv": {
+     "frames": 6000,
+     "correct": 6000
+    },
+    "ffmpeg": {
+     "frames": 6000,
+     "correct": 6000
+    }
+   },
+   "timing": {
+    "measured": true,
+    "flagged": false,
+    "method": "packets",
+    "frames_measured": 6000,
+    "displaced_frames": 0,
+    "key_frames": 24,
+    "displaced_key_frames": 0,
+    "largest_difference_s": 0.013178044444458692,
+    "agrees_with_ffprobe": true,
+    "packets_from_ffprobe": 6000,
+    "displaced_frames_from_ffprobe": 0,
+    "displaced_key_frames_from_ffprobe": 0,
+    "largest_difference_s_from_ffprobe": 0.013177600000005896,
+    "mean_difference_s_from_ffprobe": 0.00489283220741099
+   },
+   "direct_seeks": {
+    "total": 600,
+    "reported_as_requested": 600,
+    "offsets": {
+     "0": 600
+    },
+    "predicted_offsets": {
+     "0": 600
+    },
+    "prediction_agrees": 600
+   },
+   "seconds": 25.7
+  },
+  "hevc_vfr2_720p": {
+   "frames_reported": 6000,
+   "fps_reported": 28.94256877839688,
+   "width": 1280,
+   "height": 720,
+   "requests": {
+    "total": 2625,
+    "correct": 991,
+    "reported_as_requested": 2625,
+    "by_kind": {
+     "seek": {
+      "n": 75,
+      "correct": 28
+     },
+     "forward_step": {
+      "n": 325,
+      "correct": 125
+     },
+     "backward_step": {
+      "n": 625,
+      "correct": 305
+     },
+     "playback": {
+      "n": 300,
+      "correct": 60
+     },
+     "backward_step_after_playback": {
+      "n": 50,
+      "correct": 10
+     },
+     "forward_step_after_playback": {
+      "n": 50,
+      "correct": 10
+     },
+     "backward_step_sweep": {
+      "n": 600,
+      "correct": 333
+     },
+     "forward_step_sweep": {
+      "n": 600,
+      "correct": 120
+     }
+    },
+    "offsets_of_the_failures": {
+     "-1": 508,
+     "-2": 166,
+     "1": 868,
+     "2": 92
+    }
+   },
+   "sequential": {
+    "opencv": {
+     "frames": 6000,
+     "correct": 6000
+    },
+    "ffmpeg": {
+     "frames": 6000,
+     "correct": 6000
+    }
+   },
+   "timing": {
+    "measured": true,
+    "flagged": true,
+    "method": "packets",
+    "frames_measured": 6000,
+    "displaced_frames": 3754,
+    "key_frames": 24,
+    "displaced_key_frames": 14,
+    "largest_difference_s": 0.0941607333333323,
+    "agrees_with_ffprobe": true,
+    "packets_from_ffprobe": 6000,
+    "displaced_frames_from_ffprobe": 3754,
+    "displaced_key_frames_from_ffprobe": 14,
+    "largest_difference_s_from_ffprobe": 0.09416106666666746,
+    "mean_difference_s_from_ffprobe": 0.02685638622222145
+   },
+   "direct_seeks": {
+    "total": 600,
+    "reported_as_requested": 600,
+    "offsets": {
+     "-1": 71,
+     "-2": 59,
+     "0": 251,
+     "1": 192,
+     "2": 27
+    },
+    "predicted_offsets": {
+     "-1": 72,
+     "-2": 57,
+     "0": 249,
+     "1": 195,
+     "2": 27
+    },
+    "prediction_agrees": 594
+   },
+   "seconds": 25.9
+  }
+ },
+ "total": {
+  "clips": 4,
+  "requests": 10500,
+  "correct": 7051,
+  "reported_as_requested": 10500,
+  "clips_with_failures": [
+   "h264_vfr2_720p",
+   "hevc_vfr2_720p"
+  ],
+  "clips_flagged_by_the_timing_check": [
+   "h264_vfr2_720p",
+   "hevc_vfr2_720p"
+  ],
+  "sequential_decoding_correct": true,
+  "timing_check_agrees_with_ffprobe": true,
+  "direct_seeks": 2400,
+  "direct_seeks_predicted": 2394
+ }
+}

@@ -1,0 +1,734 @@
+{
+  "program": "Karlos 1.0.1",
+  "tool": "coverage.py 7.18.0",
+  "branch": true,
+  "measured": "the 119 Python files under src/ other than tests",
+  "runs": [
+    "pytest of src/ with KARLOS_VIDEOS set to a folder holding one synthetic ID25_*.mp4",
+    "verification/check_known_answers.py",
+    "verification/make_scripted_records.py and verification/check_scripted_records.py for taekwondo, boxing, kickboxing and custom (seed 1)",
+    "verification/check_round_trip.py on examples/illustrative_bout and examples/real_bouts/boxing"
+  ],
+  "totals": {
+    "statements": 15184,
+    "covered_statements": 13033,
+    "branches": 4236,
+    "covered_branches": 3203
+  },
+  "files": {
+    "src/arrancar_karlos.py": {
+      "statements": 2,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_boxing/__init__.py": {
+      "statements": 6,
+      "covered_statements": 6,
+      "branches": 2,
+      "covered_branches": 2
+    },
+    "src/karlos_boxing/boxing_config.py": {
+      "statements": 1,
+      "covered_statements": 1,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_boxing/guided_tree.py": {
+      "statements": 205,
+      "covered_statements": 200,
+      "branches": 94,
+      "covered_branches": 91
+    },
+    "src/karlos_boxing/pack.py": {
+      "statements": 27,
+      "covered_statements": 27,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_boxing/textos.py": {
+      "statements": 1,
+      "covered_statements": 1,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/_build_info.py": {
+      "statements": 2,
+      "covered_statements": 2,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/catalogo.py": {
+      "statements": 65,
+      "covered_statements": 64,
+      "branches": 18,
+      "covered_branches": 17
+    },
+    "src/karlos_core/config/__init__.py": {
+      "statements": 22,
+      "covered_statements": 21,
+      "branches": 2,
+      "covered_branches": 2
+    },
+    "src/karlos_core/constants.py": {
+      "statements": 7,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/controllers/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/controllers/annotation_controller.py": {
+      "statements": 214,
+      "covered_statements": 211,
+      "branches": 18,
+      "covered_branches": 13
+    },
+    "src/karlos_core/controllers/annotation_flow_controller.py": {
+      "statements": 334,
+      "covered_statements": 208,
+      "branches": 86,
+      "covered_branches": 37
+    },
+    "src/karlos_core/controllers/anotador/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/controllers/anotador/anotacion.py": {
+      "statements": 434,
+      "covered_statements": 348,
+      "branches": 128,
+      "covered_branches": 84
+    },
+    "src/karlos_core/controllers/anotador/asistido.py": {
+      "statements": 25,
+      "covered_statements": 23,
+      "branches": 4,
+      "covered_branches": 3
+    },
+    "src/karlos_core/controllers/anotador/estudio.py": {
+      "statements": 27,
+      "covered_statements": 25,
+      "branches": 12,
+      "covered_branches": 9
+    },
+    "src/karlos_core/controllers/anotador/exportacion.py": {
+      "statements": 283,
+      "covered_statements": 214,
+      "branches": 104,
+      "covered_branches": 58
+    },
+    "src/karlos_core/controllers/anotador/guia.py": {
+      "statements": 148,
+      "covered_statements": 119,
+      "branches": 58,
+      "covered_branches": 38
+    },
+    "src/karlos_core/controllers/anotador/paradas.py": {
+      "statements": 23,
+      "covered_statements": 18,
+      "branches": 8,
+      "covered_branches": 6
+    },
+    "src/karlos_core/controllers/anotador/revision.py": {
+      "statements": 102,
+      "covered_statements": 90,
+      "branches": 40,
+      "covered_branches": 32
+    },
+    "src/karlos_core/controllers/anotador/sesiones.py": {
+      "statements": 549,
+      "covered_statements": 465,
+      "branches": 200,
+      "covered_branches": 146
+    },
+    "src/karlos_core/controllers/anotador/tiempo_movimiento.py": {
+      "statements": 466,
+      "covered_statements": 426,
+      "branches": 184,
+      "covered_branches": 147
+    },
+    "src/karlos_core/controllers/fight_session_controller.py": {
+      "statements": 198,
+      "covered_statements": 165,
+      "branches": 70,
+      "covered_branches": 53
+    },
+    "src/karlos_core/controllers/foul_controller.py": {
+      "statements": 73,
+      "covered_statements": 70,
+      "branches": 12,
+      "covered_branches": 11
+    },
+    "src/karlos_core/controllers/navigation_controller.py": {
+      "statements": 34,
+      "covered_statements": 32,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/controllers/paso_sostenido.py": {
+      "statements": 37,
+      "covered_statements": 36,
+      "branches": 6,
+      "covered_branches": 4
+    },
+    "src/karlos_core/controllers/session_manager.py": {
+      "statements": 459,
+      "covered_statements": 378,
+      "branches": 138,
+      "covered_branches": 101
+    },
+    "src/karlos_core/controllers/shortcut_controller.py": {
+      "statements": 134,
+      "covered_statements": 132,
+      "branches": 36,
+      "covered_branches": 23
+    },
+    "src/karlos_core/controllers/undo_commands.py": {
+      "statements": 89,
+      "covered_statements": 86,
+      "branches": 26,
+      "covered_branches": 22
+    },
+    "src/karlos_core/controllers/video_manager.py": {
+      "statements": 409,
+      "covered_statements": 307,
+      "branches": 112,
+      "covered_branches": 66
+    },
+    "src/karlos_core/deporte.py": {
+      "statements": 78,
+      "covered_statements": 69,
+      "branches": 6,
+      "covered_branches": 6
+    },
+    "src/karlos_core/deporte_sencillo.py": {
+      "statements": 48,
+      "covered_statements": 44,
+      "branches": 4,
+      "covered_branches": 3
+    },
+    "src/karlos_core/formato.py": {
+      "statements": 23,
+      "covered_statements": 23,
+      "branches": 6,
+      "covered_branches": 6
+    },
+    "src/karlos_core/identidad.py": {
+      "statements": 73,
+      "covered_statements": 72,
+      "branches": 20,
+      "covered_branches": 17
+    },
+    "src/karlos_core/informe_tecnico.py": {
+      "statements": 93,
+      "covered_statements": 93,
+      "branches": 34,
+      "covered_branches": 34
+    },
+    "src/karlos_core/main.py": {
+      "statements": 170,
+      "covered_statements": 125,
+      "branches": 32,
+      "covered_branches": 14
+    },
+    "src/karlos_core/models/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/models/annotation.py": {
+      "statements": 58,
+      "covered_statements": 45,
+      "branches": 12,
+      "covered_branches": 2
+    },
+    "src/karlos_core/models/asaltos.py": {
+      "statements": 75,
+      "covered_statements": 73,
+      "branches": 24,
+      "covered_branches": 21
+    },
+    "src/karlos_core/models/fases.py": {
+      "statements": 224,
+      "covered_statements": 217,
+      "branches": 98,
+      "covered_branches": 92
+    },
+    "src/karlos_core/models/no_identificable.py": {
+      "statements": 7,
+      "covered_statements": 7,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/models/regras.py": {
+      "statements": 5,
+      "covered_statements": 5,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/models/state.py": {
+      "statements": 89,
+      "covered_statements": 83,
+      "branches": 8,
+      "covered_branches": 5
+    },
+    "src/karlos_core/models/technique.py": {
+      "statements": 50,
+      "covered_statements": 43,
+      "branches": 18,
+      "covered_branches": 8
+    },
+    "src/karlos_core/resources/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/resources/icons/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/tiempo_movimiento.py": {
+      "statements": 133,
+      "covered_statements": 118,
+      "branches": 46,
+      "covered_branches": 42
+    },
+    "src/karlos_core/utils/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/utils/app_logging.py": {
+      "statements": 32,
+      "covered_statements": 27,
+      "branches": 2,
+      "covered_branches": 1
+    },
+    "src/karlos_core/utils/config_loader.py": {
+      "statements": 59,
+      "covered_statements": 57,
+      "branches": 22,
+      "covered_branches": 20
+    },
+    "src/karlos_core/utils/frecuencia.py": {
+      "statements": 119,
+      "covered_statements": 113,
+      "branches": 40,
+      "covered_branches": 37
+    },
+    "src/karlos_core/utils/i18n.py": {
+      "statements": 53,
+      "covered_statements": 49,
+      "branches": 16,
+      "covered_branches": 14
+    },
+    "src/karlos_core/utils/merge_utils.py": {
+      "statements": 89,
+      "covered_statements": 86,
+      "branches": 58,
+      "covered_branches": 56
+    },
+    "src/karlos_core/utils/recientes.py": {
+      "statements": 21,
+      "covered_statements": 19,
+      "branches": 6,
+      "covered_branches": 6
+    },
+    "src/karlos_core/utils/resource_path.py": {
+      "statements": 17,
+      "covered_statements": 8,
+      "branches": 6,
+      "covered_branches": 1
+    },
+    "src/karlos_core/views/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/views/animaciones.py": {
+      "statements": 128,
+      "covered_statements": 61,
+      "branches": 32,
+      "covered_branches": 9
+    },
+    "src/karlos_core/views/annotation_panel.py": {
+      "statements": 195,
+      "covered_statements": 187,
+      "branches": 34,
+      "covered_branches": 29
+    },
+    "src/karlos_core/views/annotations_table.py": {
+      "statements": 239,
+      "covered_statements": 192,
+      "branches": 50,
+      "covered_branches": 22
+    },
+    "src/karlos_core/views/bout_info_popup.py": {
+      "statements": 368,
+      "covered_statements": 348,
+      "branches": 88,
+      "covered_branches": 73
+    },
+    "src/karlos_core/views/componentes.py": {
+      "statements": 318,
+      "covered_statements": 291,
+      "branches": 90,
+      "covered_branches": 82
+    },
+    "src/karlos_core/views/contador_faltas.py": {
+      "statements": 56,
+      "covered_statements": 56,
+      "branches": 8,
+      "covered_branches": 8
+    },
+    "src/karlos_core/views/detail_popup.py": {
+      "statements": 205,
+      "covered_statements": 26,
+      "branches": 60,
+      "covered_branches": 0
+    },
+    "src/karlos_core/views/dialogo_analisis.py": {
+      "statements": 139,
+      "covered_statements": 132,
+      "branches": 22,
+      "covered_branches": 16
+    },
+    "src/karlos_core/views/dialogo_deporte.py": {
+      "statements": 180,
+      "covered_statements": 172,
+      "branches": 46,
+      "covered_branches": 35
+    },
+    "src/karlos_core/views/edit_annotation_popup.py": {
+      "statements": 368,
+      "covered_statements": 350,
+      "branches": 110,
+      "covered_branches": 98
+    },
+    "src/karlos_core/views/estilos_vistas.py": {
+      "statements": 22,
+      "covered_statements": 22,
+      "branches": 10,
+      "covered_branches": 10
+    },
+    "src/karlos_core/views/fight_end_popup.py": {
+      "statements": 120,
+      "covered_statements": 120,
+      "branches": 8,
+      "covered_branches": 8
+    },
+    "src/karlos_core/views/guided_panel.py": {
+      "statements": 139,
+      "covered_statements": 137,
+      "branches": 26,
+      "covered_branches": 24
+    },
+    "src/karlos_core/views/inicio_comun.py": {
+      "statements": 137,
+      "covered_statements": 132,
+      "branches": 8,
+      "covered_branches": 6
+    },
+    "src/karlos_core/views/log_compacto.py": {
+      "statements": 256,
+      "covered_statements": 209,
+      "branches": 54,
+      "covered_branches": 25
+    },
+    "src/karlos_core/views/main_window.py": {
+      "statements": 495,
+      "covered_statements": 383,
+      "branches": 100,
+      "covered_branches": 51
+    },
+    "src/karlos_core/views/panel_fases.py": {
+      "statements": 234,
+      "covered_statements": 230,
+      "branches": 46,
+      "covered_branches": 44
+    },
+    "src/karlos_core/views/project_hub.py": {
+      "statements": 734,
+      "covered_statements": 590,
+      "branches": 144,
+      "covered_branches": 63
+    },
+    "src/karlos_core/views/referee_stop_popup.py": {
+      "statements": 48,
+      "covered_statements": 46,
+      "branches": 2,
+      "covered_branches": 2
+    },
+    "src/karlos_core/views/session_wizard.py": {
+      "statements": 137,
+      "covered_statements": 0,
+      "branches": 4,
+      "covered_branches": 0
+    },
+    "src/karlos_core/views/theme.py": {
+      "statements": 231,
+      "covered_statements": 229,
+      "branches": 18,
+      "covered_branches": 13
+    },
+    "src/karlos_core/views/timeline_overlay.py": {
+      "statements": 245,
+      "covered_statements": 208,
+      "branches": 70,
+      "covered_branches": 44
+    },
+    "src/karlos_core/views/tinta_tiempo.py": {
+      "statements": 74,
+      "covered_statements": 74,
+      "branches": 14,
+      "covered_branches": 14
+    },
+    "src/karlos_core/views/video_panel.py": {
+      "statements": 516,
+      "covered_statements": 482,
+      "branches": 96,
+      "covered_branches": 83
+    },
+    "src/karlos_core/views/welcome_screen.py": {
+      "statements": 104,
+      "covered_statements": 0,
+      "branches": 4,
+      "covered_branches": 0
+    },
+    "src/karlos_core/views/wizard_steps/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_core/views/zoom_bar.py": {
+      "statements": 166,
+      "covered_statements": 165,
+      "branches": 36,
+      "covered_branches": 34
+    },
+    "src/karlos_core/vocabulario.py": {
+      "statements": 107,
+      "covered_statements": 105,
+      "branches": 56,
+      "covered_branches": 54
+    },
+    "src/karlos_ediciones/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_ediciones/karlos.py": {
+      "statements": 17,
+      "covered_statements": 13,
+      "branches": 2,
+      "covered_branches": 1
+    },
+    "src/karlos_karate/__init__.py": {
+      "statements": 6,
+      "covered_statements": 6,
+      "branches": 2,
+      "covered_branches": 2
+    },
+    "src/karlos_karate/calculos_salida.py": {
+      "statements": 11,
+      "covered_statements": 11,
+      "branches": 2,
+      "covered_branches": 2
+    },
+    "src/karlos_karate/guided_tree.py": {
+      "statements": 192,
+      "covered_statements": 188,
+      "branches": 102,
+      "covered_branches": 97
+    },
+    "src/karlos_karate/karate_config.py": {
+      "statements": 3,
+      "covered_statements": 3,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_karate/pack.py": {
+      "statements": 59,
+      "covered_statements": 59,
+      "branches": 2,
+      "covered_branches": 2
+    },
+    "src/karlos_karate/textos.py": {
+      "statements": 1,
+      "covered_statements": 1,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_kickboxing/__init__.py": {
+      "statements": 6,
+      "covered_statements": 6,
+      "branches": 2,
+      "covered_branches": 2
+    },
+    "src/karlos_kickboxing/guided_tree.py": {
+      "statements": 238,
+      "covered_statements": 233,
+      "branches": 122,
+      "covered_branches": 117
+    },
+    "src/karlos_kickboxing/kickboxing_config.py": {
+      "statements": 16,
+      "covered_statements": 16,
+      "branches": 4,
+      "covered_branches": 4
+    },
+    "src/karlos_kickboxing/pack.py": {
+      "statements": 24,
+      "covered_statements": 22,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_kickboxing/textos.py": {
+      "statements": 1,
+      "covered_statements": 1,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_libre/__init__.py": {
+      "statements": 9,
+      "covered_statements": 5,
+      "branches": 4,
+      "covered_branches": 2
+    },
+    "src/karlos_libre/almacen.py": {
+      "statements": 148,
+      "covered_statements": 139,
+      "branches": 42,
+      "covered_branches": 37
+    },
+    "src/karlos_libre/arbol.py": {
+      "statements": 192,
+      "covered_statements": 180,
+      "branches": 78,
+      "covered_branches": 67
+    },
+    "src/karlos_libre/generador.py": {
+      "statements": 45,
+      "covered_statements": 45,
+      "branches": 8,
+      "covered_branches": 8
+    },
+    "src/karlos_libre/pack.py": {
+      "statements": 32,
+      "covered_statements": 30,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_libre/protocolo.py": {
+      "statements": 326,
+      "covered_statements": 312,
+      "branches": 146,
+      "covered_branches": 134
+    },
+    "src/karlos_libre/studio.py": {
+      "statements": 57,
+      "covered_statements": 41,
+      "branches": 10,
+      "covered_branches": 5
+    },
+    "src/karlos_libre/vistas.py": {
+      "statements": 863,
+      "covered_statements": 663,
+      "branches": 198,
+      "covered_branches": 95
+    },
+    "src/karlos_salidas/__init__.py": {
+      "statements": 0,
+      "covered_statements": 0,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_salidas/calculos_libro.py": {
+      "statements": 54,
+      "covered_statements": 54,
+      "branches": 22,
+      "covered_branches": 22
+    },
+    "src/karlos_salidas/esquema_libro.py": {
+      "statements": 167,
+      "covered_statements": 167,
+      "branches": 46,
+      "covered_branches": 46
+    },
+    "src/karlos_salidas/export_manager.py": {
+      "statements": 54,
+      "covered_statements": 51,
+      "branches": 8,
+      "covered_branches": 7
+    },
+    "src/karlos_salidas/libro_combate.py": {
+      "statements": 387,
+      "covered_statements": 371,
+      "branches": 186,
+      "covered_branches": 165
+    },
+    "src/karlos_salidas/salidas.py": {
+      "statements": 10,
+      "covered_statements": 10,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_salidas/tablas_tiempo.py": {
+      "statements": 59,
+      "covered_statements": 59,
+      "branches": 30,
+      "covered_branches": 30
+    },
+    "src/karlos_taekwondo/__init__.py": {
+      "statements": 6,
+      "covered_statements": 6,
+      "branches": 2,
+      "covered_branches": 2
+    },
+    "src/karlos_taekwondo/guided_tree.py": {
+      "statements": 294,
+      "covered_statements": 289,
+      "branches": 158,
+      "covered_branches": 151
+    },
+    "src/karlos_taekwondo/pack.py": {
+      "statements": 42,
+      "covered_statements": 42,
+      "branches": 8,
+      "covered_branches": 8
+    },
+    "src/karlos_taekwondo/taekwondo_config.py": {
+      "statements": 9,
+      "covered_statements": 9,
+      "branches": 0,
+      "covered_branches": 0
+    },
+    "src/karlos_taekwondo/textos.py": {
+      "statements": 3,
+      "covered_statements": 3,
+      "branches": 0,
+      "covered_branches": 0
+    }
+  }
+}

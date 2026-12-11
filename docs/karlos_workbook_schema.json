@@ -1,0 +1,2597 @@
+{
+ "file_format": "Karlos workbook",
+ "schema_version": "2.0",
+ "types": [
+  "integer",
+  "number",
+  "text",
+  "datetime"
+ ],
+ "origins": [
+  "recorded",
+  "derived",
+  "metadata"
+ ],
+ "sheets": [
+  {
+   "name": "about",
+   "columns": [
+    {
+     "name": "property",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Name of a property of the workbook.",
+     "values": "file_format, schema_version, program, program_build, exported_at, sport, protocol_name, protocol_version, protocol_hash, time_motion_method, sessions, events"
+    },
+    {
+     "name": "value",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Value of the property: exported_at is the export time in ISO 8601 with the UTC offset; {metodo}; sessions and events count the rows of bouts and events; the protocol properties are empty for sports without a protocol.",
+     "values": "",
+     "sport_dependent": true
+    }
+   ]
+  },
+  {
+   "name": "bouts",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "bout_id",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Bout identifier stored in the bout information, as typed.",
+     "values": ""
+    },
+    {
+     "name": "sport",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the sport package used to annotate the session.",
+     "values": "{sport}",
+     "sport_dependent": true
+    },
+    {
+     "name": "analysis_mode",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Analysis mode of the session: time_motion records only the phases of each competitor; technical_tactical records the actions as events without duration; complete records the actions with their duration.",
+     "values": "time_motion, technical_tactical, complete"
+    },
+    {
+     "name": "evaluator_id",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the evaluator who made the session, as used in the session file name.",
+     "values": ""
+    },
+    {
+     "name": "occasion",
+     "type": "integer",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Occasion of the session: 1 for the first time this evaluator annotated this video, 2 for the second, and so on.",
+     "values": ""
+    },
+    {
+     "name": "video_file",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "File name of the annotated video, without its folder.",
+     "values": ""
+    },
+    {
+     "name": "fps",
+     "type": "number",
+     "unit": "frame/s",
+     "origin": "metadata",
+     "description": "Frame rate of the video, in frames per second, used to turn frames into seconds; written with 6 decimals.",
+     "values": ""
+    },
+    {
+     "name": "fight_start_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "recorded",
+     "description": "Video frame marked by the evaluator as the start of the bout.",
+     "values": ""
+    },
+    {
+     "name": "fight_end_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "recorded",
+     "description": "Video frame marked by the evaluator as the end of the bout.",
+     "values": ""
+    },
+    {
+     "name": "fight_duration_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Duration of the bout, |fight_end_frame - fight_start_frame| / fps, rounded to 0.01 s. Empty when the start or the end of the bout is not marked.",
+     "values": ""
+    },
+    {
+     "name": "competition_name",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Name of the competition, as typed in the bout information.",
+     "values": ""
+    },
+    {
+     "name": "event_phase",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Phase of the event (for example pool or final), as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: event_phase",
+     "codebook_open": true
+    },
+    {
+     "name": "competition_type",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Type of competition, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: competition_type",
+     "codebook_open": true
+    },
+    {
+     "name": "discipline",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Discipline of the bout, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: discipline",
+     "codebook_open": true
+    },
+    {
+     "name": "category_type",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Category of the bout, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: category_type",
+     "codebook_open": true
+    },
+    {
+     "name": "age_category",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Age category of the bout, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: age_category",
+     "codebook_open": true
+    },
+    {
+     "name": "gender",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Gender category of the bout, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: gender",
+     "codebook_open": true
+    },
+    {
+     "name": "weight_category",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Weight category of the bout, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: weight_category",
+     "codebook_open": true
+    },
+    {
+     "name": "pool",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Pool or group of the bout, as typed in the bout information.",
+     "values": ""
+    },
+    {
+     "name": "area",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "{area} where the bout took place, as entered in the bout information.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "bout_number",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Number of the bout in the competition, as typed in the bout information.",
+     "values": ""
+    },
+    {
+     "name": "bout_round",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Round of the competition draw the bout belongs to, as typed in the bout information.",
+     "values": ""
+    },
+    {
+     "name": "num_rounds",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Number of rounds of the bout, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: num_rounds",
+     "codebook_open": true
+    },
+    {
+     "name": "round_duration",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Regulation duration of a round, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: round_duration",
+     "codebook_open": true
+    },
+    {
+     "name": "athlete_a_label",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Label of the first competitor in this sport ({a}).",
+     "values": "codebook: athlete",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_a_name",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Name of {a}, as typed in the bout information.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_a_country",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Country of {a}, as entered in the bout information.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_a_club",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "{club} of {a}, as typed in the bout information.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_a_corner",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Corner or colour assigned to {a}, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: corner",
+     "sport_dependent": true,
+     "codebook_open": true
+    },
+    {
+     "name": "athlete_a_guard",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Guard of {a}, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: guard",
+     "sport_dependent": true,
+     "codebook_open": true
+    },
+    {
+     "name": "athlete_b_label",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Label of the second competitor in this sport ({b}).",
+     "values": "codebook: athlete",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_b_name",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Name of {b}, as typed in the bout information.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_b_country",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Country of {b}, as entered in the bout information.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_b_club",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "{club} of {b}, as typed in the bout information.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_b_corner",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Corner or colour assigned to {b}, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: corner",
+     "sport_dependent": true,
+     "codebook_open": true
+    },
+    {
+     "name": "athlete_b_guard",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Guard of {b}, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: guard",
+     "sport_dependent": true,
+     "codebook_open": true
+    },
+    {
+     "name": "bout_winner",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Winner of the bout, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: athlete",
+     "codebook_open": true
+    },
+    {
+     "name": "bout_ending",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "How the bout ended, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+     "values": "codebook: bout_ending",
+     "codebook_open": true
+    },
+    {
+     "name": "evaluator_name",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Name of the evaluator, as typed in the bout information.",
+     "values": ""
+    },
+    {
+     "name": "evaluator_institution",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Institution of the evaluator, as typed in the bout information.",
+     "values": ""
+    },
+    {
+     "name": "analysis_date",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Date of the analysis, as typed in the bout information (kept as text, not converted to a date).",
+     "values": ""
+    },
+    {
+     "name": "n_events",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Number of records of the session, that is, its rows in events.",
+     "values": ""
+    },
+    {
+     "name": "points_a_final",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Total points of {a}: the sum, over all records of {a}, of the points of their scores ({puntos}){puntos_rival}.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "points_b_final",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Total points of {b}: the sum, over all records of {b}, of the points of their scores ({puntos}){puntos_rival}.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "active_time_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Effective time of the bout: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the stopped time, both unrounded (so it can differ by 0.01 s from fight_duration_s - stopped_time_s), never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+     "values": ""
+    },
+    {
+     "name": "stopped_time_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Time stopped by the referee: the referee stop records of both competitors, joined where they overlap, each measured as end_frame - start_frame, and the total divided by fps, or by 30 when the start or the end of the bout is not marked or fight_end_frame is not after fight_start_frame; stops outside the bout are not trimmed. Rounded to 0.01 s. Only for the complete analysis.",
+     "values": ""
+    },
+    {
+     "name": "athlete_a_active_time_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Effective time of {a}: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_a_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_a_stopped_time_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Sum of duration_s over the referee stop records of {a} in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_b_active_time_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Effective time of {b}: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_b_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete_b_stopped_time_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Sum of duration_s over the referee stop records of {b} in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "passed_validation",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Whether the session passed the program's review when it was exported: Yes, or No when the session had pending review reasons. Empty when the export path does not compute it.",
+     "values": "Yes, No"
+    },
+    {
+     "name": "tm_gap_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "metadata",
+     "description": "Time-motion parameter: the longest gap, in seconds, that still joins two actions into one fighting period when the phases are derived from the actions.",
+     "values": ""
+    },
+    {
+     "name": "tm_derive",
+     "type": "integer",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Time-motion switch: 1 when the program derives phases from the actions if there are any (complete and time-motion analysis; a time-motion session has no actions, so nothing is derived), 0 for the technical-tactical analysis, where actions have no duration.",
+     "values": "0, 1"
+    }
+   ]
+  },
+  {
+   "name": "events",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "event_id",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Position of the record in the session, from 1, after ordering by start_frame and end_frame (records with equal frames keep the order in which they were recorded). In a session made only of phases the order is by competitor, round and frame.",
+     "values": ""
+    },
+    {
+     "name": "round",
+     "type": "integer",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Round in which the record was made, as stored with the record. Empty when the record has no round.",
+     "values": ""
+    },
+    {
+     "name": "period",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "{period}",
+     "values": "{period_values}",
+     "sport_dependent": true
+    },
+    {
+     "name": "start_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "recorded",
+     "description": "First video frame of the record.",
+     "values": ""
+    },
+    {
+     "name": "end_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "recorded",
+     "description": "Last video frame of the record; equal to start_frame for a record without duration.",
+     "values": ""
+    },
+    {
+     "name": "start_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Time of the first frame of the record, in seconds from the first frame of the video (start_frame / fps), rounded to 0.01 s.",
+     "values": ""
+    },
+    {
+     "name": "duration_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "recorded",
+     "description": "Duration of the record, in seconds, as stored with the record. Empty where the analysis records the event without duration (technical-tactical analysis){faltas_duracion}.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "active_time_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Effective time of the competitor at the start of the record: the frames from fight_start_frame (or, when the start is not marked, from the earliest start_frame of the session) up to start_frame, start_frame itself not included, minus the frames of that span covered by that competitor's referee stop records, divided by fps and rounded to 0.01 s; 0 for a record that starts before that first frame. A referee stop record covers start_frame to end_frame - 1, that is end_frame - start_frame frames; in the time-motion analysis that competitor's stoppage phase records also count, and cover start_frame to end_frame. Overlapping stops are counted once. Empty in the technical-tactical analysis.",
+     "values": ""
+    },
+    {
+     "name": "athlete_side",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Competitor the row belongs to: A is the first competitor ({a}) and B the second ({b}). Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete_side",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Label of the competitor in this sport ({a} or {b}), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete",
+     "sport_dependent": true
+    },
+    {
+     "name": "category",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Category of the record in the sport's tree (for example an attack, a defence, a referee stop or a phase). Referee stop records are those with the category REFEREE STOP and phase records those with the category PHASE; the other descriptions use these names.",
+     "values": "codebook: category"
+    },
+    {
+     "name": "group",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Group of the record inside its category. Empty when the group is the same as the category.",
+     "values": "codebook: group"
+    },
+    {
+     "name": "action",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Technique or action recorded; for a phase record, the phase key; for a referee stop, the stop.",
+     "values": "codebook: action"
+    },
+    {
+     "name": "level",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Level, zone or limb of the action as written for analysis: the stored value, or, when the stored value combines several answers separated by ' | ', only its level (or limb) part.",
+     "values": "codebook: level"
+    },
+    {
+     "name": "stance",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Stance, guard side or leg of the action, as recorded.",
+     "values": "codebook: stance"
+    },
+    {
+     "name": "context",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Tactical context of the action (for example direct, counter or anticipation), as recorded.",
+     "values": "codebook: context"
+    },
+    {
+     "name": "outcome",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Outcome of the action as judged by the evaluator, as recorded.",
+     "values": "codebook: outcome"
+    },
+    {
+     "name": "sanction",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Prohibited act stored with the record, as recorded.",
+     "values": "codebook: sanction"
+    },
+    {
+     "name": "reason",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Reason why an action could not be identified, as recorded.",
+     "values": "codebook: reason"
+    },
+    {
+     "name": "score",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Score code stored with the record, written as stored (NONE means no score).",
+     "values": "codebook: score"
+    },
+    {
+     "name": "points",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Points of the score of this record in this sport: {puntos} (the points column of the codebook field score).",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "points_a",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Points of {a} accumulated before this record, adding the points of the scores of {a}'s earlier records in event_id order.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "points_b",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Points of {b} accumulated before this record, adding the points of the scores of {b}'s earlier records in event_id order.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "lead",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Lead of the competitor who made this record, before it: points_a - points_b for a record of {a}, points_b - points_a for a record of {b}, and 0 for a record of neither.",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "sanctions_a",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Number of earlier records of {a} (in event_id order) that this sport counts as a sanction: {sancion}.{sancion_nota}",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "sanctions_b",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Number of earlier records of {b} (in event_id order) that this sport counts as a sanction: {sancion}.{sancion_nota}",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "notes",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Free note typed by the evaluator for the record, kept exactly as typed.",
+     "values": ""
+    },
+    {
+     "name": "recorded_at",
+     "type": "datetime",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Date and time when the record was made, in ISO 8601, kept as text.",
+     "values": ""
+    }
+   ]
+  },
+  {
+   "name": "rounds",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "athlete_side",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Competitor whose round marks these are (A or B) when rounds are marked per competitor; empty for the round marks of the bout.",
+     "values": "codebook: athlete_side"
+    },
+    {
+     "name": "athlete",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Label of that competitor in this sport; empty for the round marks of the bout.",
+     "values": "codebook: athlete"
+    },
+    {
+     "name": "round",
+     "type": "integer",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Number of the round, from 1.",
+     "values": ""
+    },
+    {
+     "name": "start_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "recorded",
+     "description": "Video frame marked as the start of the round; empty when not marked.",
+     "values": ""
+    },
+    {
+     "name": "end_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "recorded",
+     "description": "Video frame marked as the end of the round; empty while the round is open or not marked.",
+     "values": ""
+    },
+    {
+     "name": "start_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Start of the round, start_frame / fps, rounded to 0.01 s.",
+     "values": ""
+    },
+    {
+     "name": "end_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "End of the round, end_frame / fps, rounded to 0.01 s.",
+     "values": ""
+    },
+    {
+     "name": "duration_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Duration of the round counting both marked frames, (end_frame - start_frame + 1) / fps, rounded to 0.01 s.",
+     "values": ""
+    }
+   ]
+  },
+  {
+   "name": "phase_marks",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "athlete_side",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Competitor who was in the phase that starts at this mark (A or B); empty when the phases are of the bout.",
+     "values": "codebook: athlete_side"
+    },
+    {
+     "name": "athlete",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Label of that competitor in this sport; empty when the phases are of the bout.",
+     "values": "codebook: athlete"
+    },
+    {
+     "name": "mark_n",
+     "type": "integer",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Position of the mark in the session's list of phase marks, from 1.",
+     "values": ""
+    },
+    {
+     "name": "start_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "recorded",
+     "description": "Video frame where the evaluator marked the start of the phase.",
+     "values": ""
+    },
+    {
+     "name": "state_key",
+     "type": "text",
+     "unit": "",
+     "origin": "recorded",
+     "description": "Internal key of the phase that starts at this mark.",
+     "values": "codebook: state_key"
+    },
+    {
+     "name": "state",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Label of that phase in this sport (the label column of the codebook field state_key).",
+     "values": ""
+    }
+   ]
+  },
+  {
+   "name": "tm_rounds",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "athlete_side",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Competitor the row belongs to: A is the first competitor ({a}) and B the second ({b}). Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete_side",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Label of the competitor in this sport ({a} or {b}), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete",
+     "sport_dependent": true
+    },
+    {
+     "name": "scope",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Whether the row summarises one round (round) or the whole bout added over its rounds (bout).",
+     "values": "round, bout"
+    },
+    {
+     "name": "round",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked.{asalto_unico}",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "source",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Where the phases come from: marked are the phases keyed in by the evaluator for that competitor; derived are the phases computed from that competitor's own records and from the referee stop records of both competitors (from all records when the row has no competitor), by the method described in docs/DATA_FORMATS.md, section Derived time-motion phases.",
+     "values": "marked, derived"
+    },
+    {
+     "name": "round_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Duration of the round, (end_frame - start_frame + 1) / fps from the marks of the round (see round), or the sum over the rounds for scope bout, rounded to 0.01 s.",
+     "values": ""
+    },
+    {
+     "name": "fighting_periods",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Number of intervals in the fighting phase. For derived phases an interval joins the actions that follow each other within bouts.tm_gap_s (see the method in docs/DATA_FORMATS.md), and an interval cut by a referee stop or by unobservable time counts as two; for marked phases they are the intervals as keyed in, without joining.",
+     "values": ""
+    },
+    {
+     "name": "mean_fighting_period_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Mean duration of the fighting intervals, each (end - start + 1) / fps, rounded to 0.01 s; 0 when there is none; for scope bout, the mean of the rounds weighted by their number of periods, from unrounded values.",
+     "values": ""
+    },
+    {
+     "name": "without_phase_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Time of the round not covered by any phase (for marked phases, the frames from the start of the round to the first phase mark when no phase is in force at the start), or the sum over the rounds for scope bout, rounded to 0.01 s.",
+     "values": ""
+    },
+    {
+     "name": "agreement_pct",
+     "type": "number",
+     "unit": "%",
+     "origin": "derived",
+     "description": "Percentage of the compared frames where the marked and the derived phase are the same, rounded to 0.1. Only on round rows when both sources exist.",
+     "values": ""
+    },
+    {
+     "name": "frames_compared",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Number of frames of the round that have a phase in both the marked and the derived phases: the frames over which agreement_pct is computed.",
+     "values": ""
+    },
+    {
+     "name": "marked_intervals_total_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Sum of the unrounded durations of the marked phase intervals of the round (see tm_intervals), rounded to 0.01 s. Only on marked round rows.",
+     "values": ""
+    },
+    {
+     "name": "pause_after_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Pause between the end of this round and the start of the next one, (next start_frame - end_frame - 1) / fps, rounded to 0.01 s. Only on marked round rows whose end and next round's start are marked; empty when the next round starts on the frame right after this one.",
+     "values": ""
+    }
+   ]
+  },
+  {
+   "name": "tm_states",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "athlete_side",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Competitor the row belongs to: A is the first competitor ({a}) and B the second ({b}). Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete_side",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Label of the competitor in this sport ({a} or {b}), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete",
+     "sport_dependent": true
+    },
+    {
+     "name": "scope",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Whether the row summarises one round (round) or the whole bout added over its rounds (bout).",
+     "values": "round, bout"
+    },
+    {
+     "name": "round",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked.{asalto_unico}",
+     "values": "",
+     "sport_dependent": true
+    },
+    {
+     "name": "source",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Where the phases come from: marked are the phases keyed in by the evaluator for that competitor; derived are the phases computed from that competitor's own records and from the referee stop records of both competitors (from all records when the row has no competitor), by the method described in docs/DATA_FORMATS.md, section Derived time-motion phases.",
+     "values": "marked, derived"
+    },
+    {
+     "name": "state_key",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Internal key of the phase.",
+     "values": "codebook: state_key"
+    },
+    {
+     "name": "state",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Label of the phase in this sport (the label column of the codebook field state_key).",
+     "values": ""
+    },
+    {
+     "name": "time_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Time spent in the phase during the round, frames in the phase / fps, or the sum over the rounds for scope bout, rounded to 0.01 s.",
+     "values": ""
+    },
+    {
+     "name": "pct_of_round",
+     "type": "number",
+     "unit": "%",
+     "origin": "derived",
+     "description": "time_s as a percentage of round_s in tm_rounds, computed from the unrounded times and rounded to 0.1.",
+     "values": ""
+    },
+    {
+     "name": "pct_of_observed",
+     "type": "number",
+     "unit": "%",
+     "origin": "derived",
+     "description": "{observado}",
+     "values": "",
+     "sport_dependent": true
+    }
+   ]
+  },
+  {
+   "name": "tm_intervals",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "athlete_side",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Competitor the row belongs to: A is the first competitor ({a}) and B the second ({b}). Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete_side",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Label of the competitor in this sport ({a} or {b}), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete",
+     "sport_dependent": true
+    },
+    {
+     "name": "round",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Round the interval belongs to, from the same round marks as tm_rounds.round; intervals are cut at the round limits.",
+     "values": ""
+    },
+    {
+     "name": "interval_n",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Position of the marked interval inside its round, from 1. The sheet lists only the phase intervals keyed in by the evaluator, never the derived ones.",
+     "values": ""
+    },
+    {
+     "name": "state_key",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Internal key of the phase of the interval.",
+     "values": "codebook: state_key"
+    },
+    {
+     "name": "state",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Label of that phase in this sport (the label column of the codebook field state_key).",
+     "values": ""
+    },
+    {
+     "name": "start_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "derived",
+     "description": "First video frame of the interval.",
+     "values": ""
+    },
+    {
+     "name": "end_frame",
+     "type": "integer",
+     "unit": "frame",
+     "origin": "derived",
+     "description": "Last video frame of the interval.",
+     "values": ""
+    },
+    {
+     "name": "start_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Start of the interval, start_frame / fps, rounded to 0.01 s.",
+     "values": ""
+    },
+    {
+     "name": "end_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "End of the interval, end_frame / fps, rounded to 0.01 s.",
+     "values": ""
+    },
+    {
+     "name": "duration_s",
+     "type": "number",
+     "unit": "s",
+     "origin": "derived",
+     "description": "Duration of the interval, (end_frame - start_frame + 1) / fps, rounded to 0.01 s.",
+     "values": ""
+    }
+   ]
+  },
+  {
+   "name": "tt_summary",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "athlete_side",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Competitor the row belongs to: A is the first competitor ({a}) and B the second ({b}). Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete_side",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Label of the competitor in this sport ({a} or {b}), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete",
+     "sport_dependent": true
+    },
+    {
+     "name": "metric_key",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Stable key of the metric.",
+     "values": "{metricas}",
+     "sport_dependent": true
+    },
+    {
+     "name": "metric",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Name of the metric in this sport.",
+     "values": ""
+    },
+    {
+     "name": "value",
+     "type": "number",
+     "unit": "",
+     "origin": "derived",
+     "description": "{tt_valor}",
+     "values": "",
+     "sport_dependent": true
+    }
+   ]
+  },
+  {
+   "name": "tt_counts",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "athlete_side",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Competitor the row belongs to: A is the first competitor ({a}) and B the second ({b}). Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete_side",
+     "sport_dependent": true
+    },
+    {
+     "name": "athlete",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Label of the competitor in this sport ({a} or {b}), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+     "values": "codebook: athlete",
+     "sport_dependent": true
+    },
+    {
+     "name": "dimension_key",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Stable key of what is counted.",
+     "values": "tactic, category, technique, limb, side, target, outcome, prohibited_act, round, referee_stop, question:<id>"
+    },
+    {
+     "name": "dimension",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Title of that dimension in this sport.",
+     "values": ""
+    },
+    {
+     "name": "item",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Value counted inside the dimension, taken from the columns of events: category for category, action for technique, context for tactic, stance for limb, the column whose dictionary.source is q:Sidedness for side, target for target, the label of the outcome (label column of the codebook field outcome) for outcome, sanction for prohibited_act, the column whose dictionary.source is q:<id> for question:<id>, Round <n> from round (No round when round is empty) for round, and action (Stop when action is empty) for referee_stop.",
+     "values": ""
+    },
+    {
+     "name": "n",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "{tt_n}",
+     "values": "",
+     "sport_dependent": true
+    }
+   ]
+  },
+  {
+   "name": "validation",
+   "columns": [
+    {
+     "name": "session_key",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Identifier of the exported session: the session file name without its extension (video, evaluator, occasion and, for a single-mode session, the analysis mode). Every other sheet refers to bouts through it.",
+     "values": "bouts: session_key"
+    },
+    {
+     "name": "issue_n",
+     "type": "integer",
+     "unit": "",
+     "origin": "derived",
+     "description": "Position of the warning, from 1.",
+     "values": ""
+    },
+    {
+     "name": "issue",
+     "type": "text",
+     "unit": "",
+     "origin": "derived",
+     "description": "Warning found when the export was forced although the session did not pass the export checks.",
+     "values": ""
+    }
+   ]
+  },
+  {
+   "name": "dictionary",
+   "columns": [
+    {
+     "name": "sheet",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Sheet of the workbook.",
+     "values": ""
+    },
+    {
+     "name": "column",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Column of that sheet.",
+     "values": ""
+    },
+    {
+     "name": "type",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Type of the values of the column.",
+     "values": "integer, number, text, datetime"
+    },
+    {
+     "name": "unit",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Unit of the values of the column; empty when it has none.",
+     "values": ""
+    },
+    {
+     "name": "origin",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "recorded: kept as the evaluator recorded it; derived: computed by the program from recorded data; metadata: describes the session or the file.",
+     "values": "recorded, derived, metadata"
+    },
+    {
+     "name": "description",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "What the column holds, how it is measured and how it is obtained.",
+     "values": ""
+    },
+    {
+     "name": "values",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Possible values when they are few and fixed, or codebook: <field> when they are the codes of that codebook field.",
+     "values": ""
+    },
+    {
+     "name": "source",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "For a sport-specific column of events, the field key as the sport defines it (questions start with q:); the program reads that column back into that field.",
+     "values": ""
+    }
+   ]
+  },
+  {
+   "name": "codebook",
+   "columns": [
+    {
+     "name": "field",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Codebook field: the name that dictionary.values cites as codebook: <field> for the columns that hold its codes. Two fields are terms rather than columns: area_term and club_term give this sport's word for the competition area and for the club.",
+     "values": ""
+    },
+    {
+     "name": "code",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Code as it is written in the data.",
+     "values": ""
+    },
+    {
+     "name": "label",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Label of the code in this sport; the same as the code when the sport has no other label for it.",
+     "values": ""
+    },
+    {
+     "name": "points",
+     "type": "integer",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Points of a score code in this sport; empty for other fields.",
+     "values": ""
+    },
+    {
+     "name": "order",
+     "type": "integer",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Position of the code inside its field, from 1, in the order in which the sport package lists its vocabulary.",
+     "values": ""
+    }
+   ]
+  },
+  {
+   "name": "protocol",
+   "columns": [
+    {
+     "name": "line_n",
+     "type": "integer",
+     "unit": "",
+     "origin": "metadata",
+     "description": "Line number of the protocol text, from 1.",
+     "values": ""
+    },
+    {
+     "name": "json_line",
+     "type": "text",
+     "unit": "",
+     "origin": "metadata",
+     "description": "One line of the custom protocol in canonical JSON (keys sorted, two-space indentation). Empty sheet for the built-in sports.",
+     "values": ""
+    }
+   ]
+  }
+ ],
+ "protocol_columns": {
+  "after": "recorded_at",
+  "type": "text",
+  "origin": "recorded",
+  "unit": "",
+  "common_fields": [
+   "stance",
+   "context",
+   "outcome",
+   "sanction",
+   "reason"
+  ],
+  "rule": "The sheet events has the fixed columns listed here, ending with recorded_at. After recorded_at come the columns of the sport, in the order in which the sport package lists them: one for each field that the sport records and that is not one of the common fields (stance, context, outcome, sanction, reason), then one for each question of the sport that is not already there. After them, in the alphabetical order of their field keys, come the fields stored by an earlier version of the program that hold a value in at least one record. A column name is the field key in lower case with every run of other characters than a-z and 0-9 replaced by _; a question q:<id> gives q_<identifier>; a name already used gets _2, _3 and so on. These columns hold text, are recorded, have no unit, and dictionary.source gives the original field key, which the program uses to read the column back. For a Studio protocol (sport custom) the columns are those of its questions."
+ },
+ "sports": {
+  "karate": {
+   "competitors": {
+    "A": "AKA",
+    "B": "AO"
+   },
+   "protocol_columns": [
+    {
+     "name": "base_technique",
+     "source": "base_technique",
+     "description": "Technique chosen in the sport's tree before the stance turned it into the action written in action, as recorded.",
+     "values": "codebook: base_technique"
+    }
+   ],
+   "sport_dependent_columns": {
+    "about": [
+     {
+      "name": "value",
+      "description": "Value of the property: exported_at is the export time in ISO 8601 with the UTC offset; time_motion_method is this sport's description of how the time-motion phases are defined and marked; sessions and events count the rows of bouts and events; the protocol properties are empty for sports without a protocol.",
+      "values": ""
+     }
+    ],
+    "bouts": [
+     {
+      "name": "sport",
+      "description": "Identifier of the sport package used to annotate the session.",
+      "values": "karate"
+     },
+     {
+      "name": "area",
+      "description": "Tatami where the bout took place, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_label",
+      "description": "Label of the first competitor in this sport (AKA).",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "athlete_a_name",
+      "description": "Name of AKA, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_country",
+      "description": "Country of AKA, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_club",
+      "description": "Club / Dojo of AKA, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_corner",
+      "description": "Corner or colour assigned to AKA, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: corner"
+     },
+     {
+      "name": "athlete_a_guard",
+      "description": "Guard of AKA, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: guard"
+     },
+     {
+      "name": "athlete_b_label",
+      "description": "Label of the second competitor in this sport (AO).",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "athlete_b_name",
+      "description": "Name of AO, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_country",
+      "description": "Country of AO, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_club",
+      "description": "Club / Dojo of AO, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_corner",
+      "description": "Corner or colour assigned to AO, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: corner"
+     },
+     {
+      "name": "athlete_b_guard",
+      "description": "Guard of AO, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: guard"
+     },
+     {
+      "name": "points_a_final",
+      "description": "Total points of AKA: the sum, over all records of AKA, of the points of their scores (IPPON 3, WAZA 2 and YUKO 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case).",
+      "values": ""
+     },
+     {
+      "name": "points_b_final",
+      "description": "Total points of AO: the sum, over all records of AO, of the points of their scores (IPPON 3, WAZA 2 and YUKO 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case).",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_active_time_s",
+      "description": "Effective time of AKA: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_a_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_stopped_time_s",
+      "description": "Sum of duration_s over the referee stop records of AKA in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_active_time_s",
+      "description": "Effective time of AO: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_b_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_stopped_time_s",
+      "description": "Sum of duration_s over the referee stop records of AO in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+      "values": ""
+     }
+    ],
+    "events": [
+     {
+      "name": "period",
+      "description": "Segment of effective time in which the record starts, given by the sport's rules from the unrounded active_time_s: Minute_1 from 0 s to less than 60 s; Minute_2 from 60 s to less than 120 s; Minute_3 from 120 s to less than 180 s; Minute_4 at exactly 180 s; Atoshibaraku above 180 s (regulation time 180 s). The round stored with the record is not used. Empty in the technical-tactical analysis.",
+      "values": "Minute_1, Minute_2, Minute_3, Minute_4, Atoshibaraku"
+     },
+     {
+      "name": "duration_s",
+      "description": "Duration of the record, in seconds, as stored with the record. Empty where the analysis records the event without duration (technical-tactical analysis); penalty records are stored with 0 in every analysis mode.",
+      "values": ""
+     },
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (AKA) and B the second (AO). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (AKA or AO), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "points",
+      "description": "Points of the score of this record in this sport: IPPON 3, WAZA 2 and YUKO 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case (the points column of the codebook field score).",
+      "values": ""
+     },
+     {
+      "name": "points_a",
+      "description": "Points of AKA accumulated before this record, adding the points of the scores of AKA's earlier records in event_id order.",
+      "values": ""
+     },
+     {
+      "name": "points_b",
+      "description": "Points of AO accumulated before this record, adding the points of the scores of AO's earlier records in event_id order.",
+      "values": ""
+     },
+     {
+      "name": "lead",
+      "description": "Lead of the competitor who made this record, before it: points_a - points_b for a record of AKA, points_b - points_a for a record of AO, and 0 for a record of neither.",
+      "values": ""
+     },
+     {
+      "name": "sanctions_a",
+      "description": "Number of earlier records of AKA (in event_id order) that this sport counts as a sanction: penalty records, actions stored with a linked prohibited act, and records whose category or action contains “chui”, “hansoku” or “shikkaku” (ignoring case). Penalty records are those with the category PENALTY, and a record has a linked prohibited act when its sanction column is not empty.",
+      "values": ""
+     },
+     {
+      "name": "sanctions_b",
+      "description": "Number of earlier records of AO (in event_id order) that this sport counts as a sanction: penalty records, actions stored with a linked prohibited act, and records whose category or action contains “chui”, “hansoku” or “shikkaku” (ignoring case). Penalty records are those with the category PENALTY, and a record has a linked prohibited act when its sanction column is not empty.",
+      "values": ""
+     }
+    ],
+    "tm_rounds": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (AKA) and B the second (AO). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (AKA or AO), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "round",
+      "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked. In this sport, which has one round, when no round has both marks, the bout from fight_start_frame to fight_end_frame (both marked, the end after the start) is round 1.",
+      "values": ""
+     }
+    ],
+    "tm_states": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (AKA) and B the second (AO). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (AKA or AO), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "round",
+      "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked. In this sport, which has one round, when no round has both marks, the bout from fight_start_frame to fight_end_frame (both marked, the end after the start) is round 1.",
+      "values": ""
+     },
+     {
+      "name": "pct_of_observed",
+      "description": "time_s as a percentage of the observable time (round_s minus the time in the unobservable phase), computed from the unrounded times and rounded to 0.1; 0 when there is no observable time; empty for the unobservable phase itself.",
+      "values": ""
+     }
+    ],
+    "tm_intervals": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (AKA) and B the second (AO). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (AKA or AO), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     }
+    ],
+    "tt_summary": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (AKA) and B the second (AO). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (AKA or AO), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "metric_key",
+      "description": "Stable key of the metric.",
+      "values": "actions, scored_actions, points, sanctions, mean_action_duration_s, total_action_time_s"
+     },
+     {
+      "name": "value",
+      "description": "Value of the metric for the competitor over the session: actions counts the competitor's records other than phases and referee stops; scored_actions those of them whose score gives points; points the points of their scores; sanctions the number of records, among those records, that this sport counts as a sanction (penalty records, actions stored with a linked prohibited act, and records whose category or action contains “chui”, “hansoku” or “shikkaku” (ignoring case)); mean_action_duration_s and total_action_time_s the mean and the total stored duration_s of those records (an empty duration counts as 0, and both are 0 when there are none), rounded to 0.01 s and 0.1 s, not in the technical-tactical analysis.",
+      "values": ""
+     }
+    ],
+    "tt_counts": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (AKA) and B the second (AO). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (AKA or AO), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "n",
+      "description": "Number of the competitor's records other than phases and referee stops that have that value. Records without a value for the dimension are not counted, except for category and technique, where an empty value is counted under an empty item, and for round, where records without a round count as No round. For referee_stop, the number of the competitor's referee stop records with that action. Each item counted for one competitor also has a row for the other competitor, with 0 when that competitor has none.",
+      "values": ""
+     }
+    ]
+   }
+  },
+  "taekwondo": {
+   "competitors": {
+    "A": "Chung",
+    "B": "Hong"
+   },
+   "protocol_columns": [
+    {
+     "name": "q_sidedness",
+     "source": "q:Sidedness",
+     "description": "Answer to the question “Sidedness” of this sport, as recorded.",
+     "values": "codebook: q_sidedness"
+    },
+    {
+     "name": "target",
+     "source": "target",
+     "description": "Target zone of the action, as recorded.",
+     "values": "codebook: target"
+    }
+   ],
+   "sport_dependent_columns": {
+    "about": [
+     {
+      "name": "value",
+      "description": "Value of the property: exported_at is the export time in ISO 8601 with the UTC offset; time_motion_method is this sport's description of how the time-motion phases are defined and marked; sessions and events count the rows of bouts and events; the protocol properties are empty for sports without a protocol.",
+      "values": ""
+     }
+    ],
+    "bouts": [
+     {
+      "name": "sport",
+      "description": "Identifier of the sport package used to annotate the session.",
+      "values": "taekwondo"
+     },
+     {
+      "name": "area",
+      "description": "Court where the bout took place, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_label",
+      "description": "Label of the first competitor in this sport (Chung).",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "athlete_a_name",
+      "description": "Name of Chung, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_country",
+      "description": "Country of Chung, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_club",
+      "description": "Club / Dojang of Chung, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_corner",
+      "description": "Corner or colour assigned to Chung, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: corner"
+     },
+     {
+      "name": "athlete_a_guard",
+      "description": "Guard of Chung, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: guard"
+     },
+     {
+      "name": "athlete_b_label",
+      "description": "Label of the second competitor in this sport (Hong).",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "athlete_b_name",
+      "description": "Name of Hong, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_country",
+      "description": "Country of Hong, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_club",
+      "description": "Club / Dojang of Hong, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_corner",
+      "description": "Corner or colour assigned to Hong, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: corner"
+     },
+     {
+      "name": "athlete_b_guard",
+      "description": "Guard of Hong, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: guard"
+     },
+     {
+      "name": "points_a_final",
+      "description": "Total points of Chung: the sum, over all records of Chung, of the points of their scores (6_PTS 6, 4_PTS 4, 3_PTS 3, 2_PTS 2 and 1_PT 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case); in this sport this includes the referee stop records that carry a score (points from the opponent's gam-jeom).",
+      "values": ""
+     },
+     {
+      "name": "points_b_final",
+      "description": "Total points of Hong: the sum, over all records of Hong, of the points of their scores (6_PTS 6, 4_PTS 4, 3_PTS 3, 2_PTS 2 and 1_PT 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case); in this sport this includes the referee stop records that carry a score (points from the opponent's gam-jeom).",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_active_time_s",
+      "description": "Effective time of Chung: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_a_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_stopped_time_s",
+      "description": "Sum of duration_s over the referee stop records of Chung in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_active_time_s",
+      "description": "Effective time of Hong: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_b_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_stopped_time_s",
+      "description": "Sum of duration_s over the referee stop records of Hong in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+      "values": ""
+     }
+    ],
+    "events": [
+     {
+      "name": "period",
+      "description": "Round of the record: Round_<n> for a record stored with round n, in any analysis mode; Outside_rounds for a record stored without round when another record of the session has one; otherwise the round given by the sport's rules from the unrounded active_time_s, where each round lasts 120 s of effective time (Round_1 from 0 s to less than 120 s; Round_2 from 120 s to less than 240 s; Round_3 from 240 s to less than 360 s; Round_4 from 360 s on). In the technical-tactical analysis, records without round are empty when no record of the session has a round.",
+      "values": "Round_1, Round_2, Round_3, Round_4, Outside_rounds"
+     },
+     {
+      "name": "duration_s",
+      "description": "Duration of the record, in seconds, as stored with the record. Empty where the analysis records the event without duration (technical-tactical analysis).",
+      "values": ""
+     },
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Chung) and B the second (Hong). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Chung or Hong), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "points",
+      "description": "Points of the score of this record in this sport: 6_PTS 6, 4_PTS 4, 3_PTS 3, 2_PTS 2 and 1_PT 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case (the points column of the codebook field score).",
+      "values": ""
+     },
+     {
+      "name": "points_a",
+      "description": "Points of Chung accumulated before this record, adding the points of the scores of Chung's earlier records in event_id order.",
+      "values": ""
+     },
+     {
+      "name": "points_b",
+      "description": "Points of Hong accumulated before this record, adding the points of the scores of Hong's earlier records in event_id order.",
+      "values": ""
+     },
+     {
+      "name": "lead",
+      "description": "Lead of the competitor who made this record, before it: points_a - points_b for a record of Chung, points_b - points_a for a record of Hong, and 0 for a record of neither.",
+      "values": ""
+     },
+     {
+      "name": "sanctions_a",
+      "description": "Number of earlier records of Chung (in event_id order) that this sport counts as a sanction: referee stop records whose action contains “gam-jeom” (ignoring case), except the automatic records that give the points to the opponent (“Gam-jeom (1 point for opponent)” and “Gam-jeom for passivity in the last 10 s (2 points for opponent)”). A record is one of those automatic records when its action is one of those labels, ignoring case and surrounding spaces.",
+      "values": ""
+     },
+     {
+      "name": "sanctions_b",
+      "description": "Number of earlier records of Hong (in event_id order) that this sport counts as a sanction: referee stop records whose action contains “gam-jeom” (ignoring case), except the automatic records that give the points to the opponent (“Gam-jeom (1 point for opponent)” and “Gam-jeom for passivity in the last 10 s (2 points for opponent)”). A record is one of those automatic records when its action is one of those labels, ignoring case and surrounding spaces.",
+      "values": ""
+     }
+    ],
+    "tm_rounds": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Chung) and B the second (Hong). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Chung or Hong), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "round",
+      "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked.",
+      "values": ""
+     }
+    ],
+    "tm_states": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Chung) and B the second (Hong). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Chung or Hong), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "round",
+      "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked.",
+      "values": ""
+     },
+     {
+      "name": "pct_of_observed",
+      "description": "Empty: this sport has no unobservable phase, so no observable time is computed.",
+      "values": ""
+     }
+    ],
+    "tm_intervals": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Chung) and B the second (Hong). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Chung or Hong), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     }
+    ],
+    "tt_summary": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Chung) and B the second (Hong). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Chung or Hong), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "metric_key",
+      "description": "Stable key of the metric.",
+      "values": "actions, scored_actions, points, sanction_points, sanctions, mean_action_duration_s, total_action_time_s"
+     },
+     {
+      "name": "value",
+      "description": "Value of the metric for the competitor over the session: actions counts the competitor's records other than phases and referee stops; scored_actions those of them whose score gives points; points the points of their scores; sanction_points the points of the competitor's referee stop records that carry a score; sanctions the number of records, among those records and the competitor's referee stop records, that this sport counts as a sanction (referee stop records whose action contains “gam-jeom” (ignoring case), except the automatic records that give the points to the opponent (“Gam-jeom (1 point for opponent)” and “Gam-jeom for passivity in the last 10 s (2 points for opponent)”)); mean_action_duration_s and total_action_time_s the mean and the total stored duration_s of those records (an empty duration counts as 0, and both are 0 when there are none), rounded to 0.01 s and 0.1 s, not in the technical-tactical analysis.",
+      "values": ""
+     }
+    ],
+    "tt_counts": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Chung) and B the second (Hong). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Chung or Hong), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "n",
+      "description": "Number of the competitor's records other than phases and referee stops that have that value. Records without a value for the dimension are not counted, except for category and technique, where an empty value is counted under an empty item, and for round, where records without a round count as No round. For referee_stop, the number of the competitor's referee stop records with that action, leaving out those that carry a score (points from the opponent's gam-jeom). Each item counted for one competitor also has a row for the other competitor, with 0 when that competitor has none.",
+      "values": ""
+     }
+    ]
+   }
+  },
+  "box": {
+   "competitors": {
+    "A": "Red",
+    "B": "Blue"
+   },
+   "protocol_columns": [
+    {
+     "name": "target",
+     "source": "target",
+     "description": "Target zone of the action, as recorded.",
+     "values": "codebook: target"
+    }
+   ],
+   "sport_dependent_columns": {
+    "about": [
+     {
+      "name": "value",
+      "description": "Value of the property: exported_at is the export time in ISO 8601 with the UTC offset; time_motion_method is this sport's description of how the time-motion phases are defined and marked; sessions and events count the rows of bouts and events; the protocol properties are empty for sports without a protocol.",
+      "values": ""
+     }
+    ],
+    "bouts": [
+     {
+      "name": "sport",
+      "description": "Identifier of the sport package used to annotate the session.",
+      "values": "box"
+     },
+     {
+      "name": "area",
+      "description": "Ring where the bout took place, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_label",
+      "description": "Label of the first competitor in this sport (Red).",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "athlete_a_name",
+      "description": "Name of Red, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_country",
+      "description": "Country of Red, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_club",
+      "description": "Club / Gym of Red, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_corner",
+      "description": "Corner or colour assigned to Red, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: corner"
+     },
+     {
+      "name": "athlete_a_guard",
+      "description": "Guard of Red, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: guard"
+     },
+     {
+      "name": "athlete_b_label",
+      "description": "Label of the second competitor in this sport (Blue).",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "athlete_b_name",
+      "description": "Name of Blue, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_country",
+      "description": "Country of Blue, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_club",
+      "description": "Club / Gym of Blue, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_corner",
+      "description": "Corner or colour assigned to Blue, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: corner"
+     },
+     {
+      "name": "athlete_b_guard",
+      "description": "Guard of Blue, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: guard"
+     },
+     {
+      "name": "points_a_final",
+      "description": "Total points of Red: the sum, over all records of Red, of the points of their scores (LANDED 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case).",
+      "values": ""
+     },
+     {
+      "name": "points_b_final",
+      "description": "Total points of Blue: the sum, over all records of Blue, of the points of their scores (LANDED 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case).",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_active_time_s",
+      "description": "Effective time of Red: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_a_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_stopped_time_s",
+      "description": "Sum of duration_s over the referee stop records of Red in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_active_time_s",
+      "description": "Effective time of Blue: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_b_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_stopped_time_s",
+      "description": "Sum of duration_s over the referee stop records of Blue in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+      "values": ""
+     }
+    ],
+    "events": [
+     {
+      "name": "period",
+      "description": "Round of the record: Round_<n> for a record stored with round n, in any analysis mode; Outside_rounds for a record stored without round when another record of the session has one; otherwise the round given by the sport's rules from the unrounded active_time_s, where each round lasts 180 s of effective time (Round_1 from 0 s to less than 180 s; Round_2 from 180 s to less than 360 s; Round_3 from 360 s to less than 540 s; Round_4 from 540 s on). In the technical-tactical analysis, records without round are empty when no record of the session has a round.",
+      "values": "Round_1, Round_2, Round_3, Round_4, Outside_rounds"
+     },
+     {
+      "name": "duration_s",
+      "description": "Duration of the record, in seconds, as stored with the record. Empty where the analysis records the event without duration (technical-tactical analysis).",
+      "values": ""
+     },
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "points",
+      "description": "Points of the score of this record in this sport: LANDED 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case (the points column of the codebook field score).",
+      "values": ""
+     },
+     {
+      "name": "points_a",
+      "description": "Points of Red accumulated before this record, adding the points of the scores of Red's earlier records in event_id order.",
+      "values": ""
+     },
+     {
+      "name": "points_b",
+      "description": "Points of Blue accumulated before this record, adding the points of the scores of Blue's earlier records in event_id order.",
+      "values": ""
+     },
+     {
+      "name": "lead",
+      "description": "Lead of the competitor who made this record, before it: points_a - points_b for a record of Red, points_b - points_a for a record of Blue, and 0 for a record of neither.",
+      "values": ""
+     },
+     {
+      "name": "sanctions_a",
+      "description": "Number of earlier records of Red (in event_id order) that this sport counts as a sanction: records whose category followed by the action contains “referee stop - warning” (ignoring case). The category and the action are joined with one space before the search.",
+      "values": ""
+     },
+     {
+      "name": "sanctions_b",
+      "description": "Number of earlier records of Blue (in event_id order) that this sport counts as a sanction: records whose category followed by the action contains “referee stop - warning” (ignoring case). The category and the action are joined with one space before the search.",
+      "values": ""
+     }
+    ],
+    "tm_rounds": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "round",
+      "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked.",
+      "values": ""
+     }
+    ],
+    "tm_states": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "round",
+      "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked.",
+      "values": ""
+     },
+     {
+      "name": "pct_of_observed",
+      "description": "Empty: this sport has no unobservable phase, so no observable time is computed.",
+      "values": ""
+     }
+    ],
+    "tm_intervals": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     }
+    ],
+    "tt_summary": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "metric_key",
+      "description": "Stable key of the metric.",
+      "values": "actions, scored_actions, sanctions, mean_action_duration_s, total_action_time_s"
+     },
+     {
+      "name": "value",
+      "description": "Value of the metric for the competitor over the session: actions counts the competitor's records other than phases and referee stops; scored_actions those of them whose score gives points; sanctions the number of records, among those records and the competitor's referee stop records, that this sport counts as a sanction (records whose category followed by the action contains “referee stop - warning” (ignoring case)); mean_action_duration_s and total_action_time_s the mean and the total stored duration_s of those records (an empty duration counts as 0, and both are 0 when there are none), rounded to 0.01 s and 0.1 s, not in the technical-tactical analysis.",
+      "values": ""
+     }
+    ],
+    "tt_counts": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "n",
+      "description": "Number of the competitor's records other than phases and referee stops that have that value. Records without a value for the dimension are not counted, except for category and technique, where an empty value is counted under an empty item, and for round, where records without a round count as No round. For referee_stop, the number of the competitor's referee stop records with that action. Each item counted for one competitor also has a row for the other competitor, with 0 when that competitor has none.",
+      "values": ""
+     }
+    ]
+   }
+  },
+  "kickboxing": {
+   "competitors": {
+    "A": "Red",
+    "B": "Blue"
+   },
+   "protocol_columns": [
+    {
+     "name": "target",
+     "source": "target",
+     "description": "Target zone of the action, as recorded.",
+     "values": "codebook: target"
+    },
+    {
+     "name": "q_leg_zone",
+     "source": "q:Leg Zone",
+     "description": "Answer to the question “Leg Zone” of this sport, as recorded.",
+     "values": "codebook: q_leg_zone"
+    }
+   ],
+   "sport_dependent_columns": {
+    "about": [
+     {
+      "name": "value",
+      "description": "Value of the property: exported_at is the export time in ISO 8601 with the UTC offset; time_motion_method is this sport's description of how the time-motion phases are defined and marked; sessions and events count the rows of bouts and events; the protocol properties are empty for sports without a protocol.",
+      "values": ""
+     }
+    ],
+    "bouts": [
+     {
+      "name": "sport",
+      "description": "Identifier of the sport package used to annotate the session.",
+      "values": "kickboxing"
+     },
+     {
+      "name": "area",
+      "description": "Ring where the bout took place, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_label",
+      "description": "Label of the first competitor in this sport (Red).",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "athlete_a_name",
+      "description": "Name of Red, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_country",
+      "description": "Country of Red, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_club",
+      "description": "Club / Gym of Red, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_corner",
+      "description": "Corner or colour assigned to Red, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: corner"
+     },
+     {
+      "name": "athlete_a_guard",
+      "description": "Guard of Red, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: guard"
+     },
+     {
+      "name": "athlete_b_label",
+      "description": "Label of the second competitor in this sport (Blue).",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "athlete_b_name",
+      "description": "Name of Blue, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_country",
+      "description": "Country of Blue, as entered in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_club",
+      "description": "Club / Gym of Blue, as typed in the bout information.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_corner",
+      "description": "Corner or colour assigned to Blue, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: corner"
+     },
+     {
+      "name": "athlete_b_guard",
+      "description": "Guard of Blue, as chosen in the bout information. The codebook gives the options the program offers; a session may hold another value, typed or saved by an earlier version.",
+      "values": "codebook: guard"
+     },
+     {
+      "name": "points_a_final",
+      "description": "Total points of Red: the sum, over all records of Red, of the points of their scores (SCORED 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case).",
+      "values": ""
+     },
+     {
+      "name": "points_b_final",
+      "description": "Total points of Blue: the sum, over all records of Blue, of the points of their scores (SCORED 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case).",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_active_time_s",
+      "description": "Effective time of Red: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_a_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+      "values": ""
+     },
+     {
+      "name": "athlete_a_stopped_time_s",
+      "description": "Sum of duration_s over the referee stop records of Red in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_active_time_s",
+      "description": "Effective time of Blue: the bout duration, |fight_end_frame - fight_start_frame| / fps, minus the unrounded sum in athlete_b_stopped_time_s, never below 0, rounded to 0.01 s. Only for the complete analysis; written as 0 (not empty) when the start or the end of the bout is not marked.",
+      "values": ""
+     },
+     {
+      "name": "athlete_b_stopped_time_s",
+      "description": "Sum of duration_s over the referee stop records of Blue in events (an empty duration counts as 0), without joining overlaps, rounded to 0.01 s. Only for the complete analysis.",
+      "values": ""
+     }
+    ],
+    "events": [
+     {
+      "name": "period",
+      "description": "Round of the record: Round_<n> for a record stored with round n, in any analysis mode; Outside_rounds for a record stored without round when another record of the session has one; otherwise the round given by the sport's rules from the unrounded active_time_s, where each round lasts 120 s of effective time (Round_1 from 0 s to less than 120 s; Round_2 from 120 s to less than 240 s; Round_3 from 240 s to less than 360 s; Round_4 from 360 s on). In the technical-tactical analysis, records without round are empty when no record of the session has a round.",
+      "values": "Round_1, Round_2, Round_3, Round_4, Outside_rounds"
+     },
+     {
+      "name": "duration_s",
+      "description": "Duration of the record, in seconds, as stored with the record. Empty where the analysis records the event without duration (technical-tactical analysis).",
+      "values": ""
+     },
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "points",
+      "description": "Points of the score of this record in this sport: SCORED 1; any other score gives 0, a score written as its label counts like its code, and codes and labels are compared ignoring case (the points column of the codebook field score).",
+      "values": ""
+     },
+     {
+      "name": "points_a",
+      "description": "Points of Red accumulated before this record, adding the points of the scores of Red's earlier records in event_id order.",
+      "values": ""
+     },
+     {
+      "name": "points_b",
+      "description": "Points of Blue accumulated before this record, adding the points of the scores of Blue's earlier records in event_id order.",
+      "values": ""
+     },
+     {
+      "name": "lead",
+      "description": "Lead of the competitor who made this record, before it: points_a - points_b for a record of Red, points_b - points_a for a record of Blue, and 0 for a record of neither.",
+      "values": ""
+     },
+     {
+      "name": "sanctions_a",
+      "description": "Number of earlier records of Red (in event_id order) that this sport counts as a sanction: records whose category followed by the action contains “referee stop - official warning” or “referee stop - minus point” (ignoring case). The category and the action are joined with one space before the search.",
+      "values": ""
+     },
+     {
+      "name": "sanctions_b",
+      "description": "Number of earlier records of Blue (in event_id order) that this sport counts as a sanction: records whose category followed by the action contains “referee stop - official warning” or “referee stop - minus point” (ignoring case). The category and the action are joined with one space before the search.",
+      "values": ""
+     }
+    ],
+    "tm_rounds": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "round",
+      "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked.",
+      "values": ""
+     }
+    ],
+    "tm_states": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "round",
+      "description": "Round summarised by the row; empty when scope is bout. The rounds are those of the rounds sheet: the competitor's own round marks when the session has round marks per competitor (rows without their own round marks are then not written), otherwise the round marks of the bout; a round is summarised only when its start_frame and end_frame are both marked.",
+      "values": ""
+     },
+     {
+      "name": "pct_of_observed",
+      "description": "Empty: this sport has no unobservable phase, so no observable time is computed.",
+      "values": ""
+     }
+    ],
+    "tm_intervals": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     }
+    ],
+    "tt_summary": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "metric_key",
+      "description": "Stable key of the metric.",
+      "values": "actions, scored_actions, points, sanctions, mean_action_duration_s, total_action_time_s"
+     },
+     {
+      "name": "value",
+      "description": "Value of the metric for the competitor over the session: actions counts the competitor's records other than phases and referee stops; scored_actions those of them whose score gives points; points the points of their scores; sanctions the number of records, among those records and the competitor's referee stop records, that this sport counts as a sanction (records whose category followed by the action contains “referee stop - official warning” or “referee stop - minus point” (ignoring case)); mean_action_duration_s and total_action_time_s the mean and the total stored duration_s of those records (an empty duration counts as 0, and both are 0 when there are none), rounded to 0.01 s and 0.1 s, not in the technical-tactical analysis.",
+      "values": ""
+     }
+    ],
+    "tt_counts": [
+     {
+      "name": "athlete_side",
+      "description": "Competitor the row belongs to: A is the first competitor (Red) and B the second (Blue). Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete_side"
+     },
+     {
+      "name": "athlete",
+      "description": "Label of the competitor in this sport (Red or Blue), the same as athlete_side written with the sport's term. Empty when the row belongs to the whole bout.",
+      "values": "codebook: athlete"
+     },
+     {
+      "name": "n",
+      "description": "Number of the competitor's records other than phases and referee stops that have that value. Records without a value for the dimension are not counted, except for category and technique, where an empty value is counted under an empty item, and for round, where records without a round count as No round. For referee_stop, the number of the competitor's referee stop records with that action. Each item counted for one competitor also has a row for the other competitor, with 0 when that competitor has none.",
+      "values": ""
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1052 @@
+{
+ "sport": "custom",
+ "analysis": "complete",
+ "rounds": [
+  [
+   300,
+   3300
+  ],
+  [
+   3600,
+   6600
+  ],
+  [
+   6900,
+   9900
+  ]
+ ],
+ "entries": [
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 408,
+   "offset": 450,
+   "answers": [
+    "action=attack",
+    "side=right",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 648,
+   "offset": 658,
+   "answers": [
+    "action=attack",
+    "side=right",
+    "result=not_scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 816,
+   "offset": 829,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1031,
+   "offset": 1065,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1230,
+   "offset": 1260,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 1450,
+   "offset": 1523,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1606,
+   "offset": 1643,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1801,
+   "offset": 1831,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 2027,
+   "offset": 2125,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2248,
+   "offset": 2254,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=not_scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2444,
+   "offset": 2478,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2617,
+   "offset": 2637,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2837,
+   "offset": 2849,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3020,
+   "offset": 3027,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3701,
+   "offset": 3708,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3941,
+   "offset": 3981,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4100,
+   "offset": 4130,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4343,
+   "offset": 4362,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4527,
+   "offset": 4534,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 4733,
+   "offset": 4807,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4948,
+   "offset": 4982,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5131,
+   "offset": 5172,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5314,
+   "offset": 5342,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5514,
+   "offset": 5534,
+   "answers": [
+    "action=attack",
+    "side=right",
+    "result=not_scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "sanction",
+   "onset": 5748,
+   "offset": 5837,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5918,
+   "offset": 5925,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 6126,
+   "offset": 6167,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 6341,
+   "offset": 6353,
+   "answers": [
+    "action=attack",
+    "side=right",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7011,
+   "offset": 7035,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7207,
+   "offset": 7234,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=not_scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7446,
+   "offset": 7484,
+   "answers": [
+    "action=attack",
+    "side=right",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7627,
+   "offset": 7665,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7842,
+   "offset": 7860,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 8019,
+   "offset": 8097,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8237,
+   "offset": 8274,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8432,
+   "offset": 8463,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8637,
+   "offset": 8645,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8830,
+   "offset": 8851,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9047,
+   "offset": 9078,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9226,
+   "offset": 9243,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "unknown",
+   "onset": 9423,
+   "offset": 9464,
+   "answers": [
+    "no_ident",
+    "Mot:CameraCut"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9644,
+   "offset": 9673,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 404,
+   "offset": 429,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 627,
+   "offset": 654,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 829,
+   "offset": 847,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=not_scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1019,
+   "offset": 1031,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1219,
+   "offset": 1257,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1416,
+   "offset": 1460,
+   "answers": [
+    "action=attack",
+    "side=right",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 1630,
+   "offset": 1742,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1804,
+   "offset": 1824,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 2004,
+   "offset": 2089,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2212,
+   "offset": 2220,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2449,
+   "offset": 2465,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2631,
+   "offset": 2669,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2846,
+   "offset": 2879,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3037,
+   "offset": 3057,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3743,
+   "offset": 3782,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3931,
+   "offset": 3951,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4136,
+   "offset": 4143,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4328,
+   "offset": 4370,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4523,
+   "offset": 4556,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4706,
+   "offset": 4731,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 4911,
+   "offset": 4984,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5106,
+   "offset": 5131,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=not_scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5307,
+   "offset": 5317,
+   "answers": [
+    "action=attack",
+    "side=right",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5522,
+   "offset": 5547,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5750,
+   "offset": 5766,
+   "answers": [
+    "action=attack",
+    "side=right",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5929,
+   "offset": 5971,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 6119,
+   "offset": 6133,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 6303,
+   "offset": 6344,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7005,
+   "offset": 7048,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7216,
+   "offset": 7258,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7432,
+   "offset": 7448,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=not_scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7652,
+   "offset": 7697,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7835,
+   "offset": 7843,
+   "answers": [
+    "action=defence",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8027,
+   "offset": 8045,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 8225,
+   "offset": 8291,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8416,
+   "offset": 8458,
+   "answers": [
+    "action=feint",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8646,
+   "offset": 8679,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=not_scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8840,
+   "offset": 8858,
+   "answers": [
+    "action=attack",
+    "side=left",
+    "result=scored"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "sanction",
+   "onset": 9034,
+   "offset": 9100,
+   "answers": [
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 9245,
+   "offset": 9275,
+   "answers": [
+    "action=feint",
+    "side=left"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "unknown",
+   "onset": 9421,
+   "offset": 9459,
+   "answers": [
+    "no_ident",
+    "Mot:CameraCut"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 9634,
+   "offset": 9641,
+   "answers": [
+    "action=defence",
+    "side=right"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  }
+ ],
+ "protocol_hash": "4c120e4999f80532e608531dce18f4891773150a6edb0fb7b9d1e8f7d9cac4b9"
+}

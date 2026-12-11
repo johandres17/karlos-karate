@@ -1,0 +1,1042 @@
+{
+ "sport": "box",
+ "analysis": "complete",
+ "rounds": [
+  [
+   300,
+   3300
+  ],
+  [
+   3600,
+   6600
+  ],
+  [
+   6900,
+   9900
+  ]
+ ],
+ "entries": [
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 408,
+   "offset": 450,
+   "answers": [
+    "T:Counterattack",
+    "K:Rear Hook",
+    "Z:Head",
+    "R:LANDED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 648,
+   "offset": 658,
+   "answers": [
+    "otra",
+    "falta",
+    "K:Back of Head or Neck"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 816,
+   "offset": 829,
+   "answers": [
+    "K:Feint",
+    "M:Upper Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1031,
+   "offset": 1065,
+   "answers": [
+    "K:Feint",
+    "M:Upper Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1230,
+   "offset": 1260,
+   "answers": [
+    "K:Slip"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 1450,
+   "offset": 1523,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1606,
+   "offset": 1643,
+   "answers": [
+    "K:Footwork"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1801,
+   "offset": 1831,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 2027,
+   "offset": 2125,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2248,
+   "offset": 2254,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2444,
+   "offset": 2478,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2617,
+   "offset": 2637,
+   "answers": [
+    "T:Attack",
+    "K:Cross",
+    "Z:Head",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2837,
+   "offset": 2849,
+   "answers": [
+    "otra",
+    "falta",
+    "K:Back of Head or Neck"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3020,
+   "offset": 3027,
+   "answers": [
+    "K:Feint",
+    "M:Lower Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3701,
+   "offset": 3708,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3941,
+   "offset": 3981,
+   "answers": [
+    "K:Footwork"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4100,
+   "offset": 4130,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4343,
+   "offset": 4362,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4527,
+   "offset": 4534,
+   "answers": [
+    "K:Footwork"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 4733,
+   "offset": 4807,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4948,
+   "offset": 4982,
+   "answers": [
+    "T:Attack",
+    "K:Rear Hook",
+    "Z:Body",
+    "R:MISSED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5131,
+   "offset": 5172,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5314,
+   "offset": 5342,
+   "answers": [
+    "otra",
+    "falta",
+    "K:Ducking Below the Belt"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5514,
+   "offset": 5534,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "sanction",
+   "onset": 5748,
+   "offset": 5837,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Warning"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5918,
+   "offset": 5925,
+   "answers": [
+    "K:Footwork"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 6126,
+   "offset": 6167,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 6341,
+   "offset": 6353,
+   "answers": [
+    "T:Attack",
+    "K:Lead Uppercut",
+    "Z:Body",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7011,
+   "offset": 7035,
+   "answers": [
+    "T:Attack",
+    "K:Cross",
+    "Z:Head",
+    "R:MISSED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7207,
+   "offset": 7234,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7446,
+   "offset": 7484,
+   "answers": [
+    "T:Counterattack",
+    "K:Lead Uppercut",
+    "Z:Body",
+    "R:LANDED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7627,
+   "offset": 7665,
+   "answers": [
+    "T:Counterattack",
+    "K:Jab",
+    "Z:Head",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7842,
+   "offset": 7860,
+   "answers": [
+    "T:Attack",
+    "K:Lead Hook",
+    "Z:Head",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 8019,
+   "offset": 8097,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8237,
+   "offset": 8274,
+   "answers": [
+    "T:Counterattack",
+    "K:Lead Uppercut",
+    "Z:Head",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8432,
+   "offset": 8463,
+   "answers": [
+    "K:Slip"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8637,
+   "offset": 8645,
+   "answers": [
+    "T:Counterattack",
+    "K:Cross",
+    "Z:Head",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8830,
+   "offset": 8851,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9047,
+   "offset": 9078,
+   "answers": [
+    "K:Slip"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9226,
+   "offset": 9243,
+   "answers": [
+    "K:Slip"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "unknown",
+   "onset": 9423,
+   "offset": 9464,
+   "answers": [
+    "no_ident",
+    "Mot:CameraCut"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9644,
+   "offset": 9673,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 434,
+   "offset": 470,
+   "answers": [
+    "K:Footwork"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 610,
+   "offset": 617,
+   "answers": [
+    "K:Slip"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 822,
+   "offset": 852,
+   "answers": [
+    "otra",
+    "falta",
+    "K:Low Blow"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1024,
+   "offset": 1056,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1253,
+   "offset": 1271,
+   "answers": [
+    "K:Footwork"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1419,
+   "offset": 1431,
+   "answers": [
+    "K:Slip"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 1619,
+   "offset": 1736,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1849,
+   "offset": 1887,
+   "answers": [
+    "T:Attack",
+    "K:Cross",
+    "Z:Head",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 2016,
+   "offset": 2114,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2230,
+   "offset": 2237,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2417,
+   "offset": 2424,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2628,
+   "offset": 2643,
+   "answers": [
+    "K:Footwork"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2805,
+   "offset": 2821,
+   "answers": [
+    "K:Parry"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3031,
+   "offset": 3069,
+   "answers": [
+    "K:Slip"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3746,
+   "offset": 3779,
+   "answers": [
+    "T:Counterattack",
+    "K:Rear Hook",
+    "Z:Body",
+    "R:MISSED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3937,
+   "offset": 3957,
+   "answers": [
+    "otra",
+    "falta",
+    "K:Hitting After Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4143,
+   "offset": 4182,
+   "answers": [
+    "K:Parry"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4331,
+   "offset": 4351,
+   "answers": [
+    "T:Counterattack",
+    "K:Rear Uppercut",
+    "Z:Head",
+    "R:LANDED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4536,
+   "offset": 4543,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4728,
+   "offset": 4770,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 4923,
+   "offset": 5025,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5143,
+   "offset": 5176,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5306,
+   "offset": 5331,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5511,
+   "offset": 5530,
+   "answers": [
+    "K:Slip"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5706,
+   "offset": 5731,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5907,
+   "offset": 5917,
+   "answers": [
+    "otra",
+    "falta",
+    "K:Back of Head or Neck"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 6122,
+   "offset": 6147,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 6350,
+   "offset": 6366,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7029,
+   "offset": 7071,
+   "answers": [
+    "T:Counterattack",
+    "K:Lead Hook",
+    "Z:Head",
+    "R:MISSED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7219,
+   "offset": 7233,
+   "answers": [
+    "K:Feint",
+    "M:Upper Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7403,
+   "offset": 7444,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7605,
+   "offset": 7648,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7816,
+   "offset": 7858,
+   "answers": [
+    "T:Attack",
+    "K:Rear Hook",
+    "Z:Head",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8032,
+   "offset": 8048,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 8252,
+   "offset": 8357,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Break"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8442,
+   "offset": 8480,
+   "answers": [
+    "K:Block"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8605,
+   "offset": 8635,
+   "answers": [
+    "K:Weave"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8815,
+   "offset": 8843,
+   "answers": [
+    "T:Counterattack",
+    "K:Lead Uppercut",
+    "Z:Body",
+    "R:LANDED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "sanction",
+   "onset": 9009,
+   "offset": 9082,
+   "answers": [
+    "otra",
+    "parada",
+    "P:Warning"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 9239,
+   "offset": 9272,
+   "answers": [
+    "otra",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "unknown",
+   "onset": 9440,
+   "offset": 9458,
+   "answers": [
+    "no_ident",
+    "Mot:TooFast"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 9634,
+   "offset": 9646,
+   "answers": [
+    "T:Counterattack",
+    "K:Lead Hook",
+    "Z:Body",
+    "R:BLOCKED"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  }
+ ]
+}

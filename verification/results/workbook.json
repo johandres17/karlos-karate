@@ -1,0 +1,2156 @@
+{
+ "workbooks": [
+  {
+   "workbook": "examples/illustrative_bout/illustrative_bout_combined.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 7335,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 170,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 170,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 1,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 7165,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 137,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 411,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 263,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 1297,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 1295,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 239,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 143,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 143,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 143,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 239,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": [
+    "bouts!row 2 category_type: 'Female Kumite' is not among the options of codebook field category_type (open list)"
+   ]
+  },
+  {
+   "workbook": "examples/illustrative_bout/illustrative_bout_technical_tactical.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 6525,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 170,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 170,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 1,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 6355,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 137,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 411,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 74,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 1121,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 1119,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 195,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 125,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 125,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 125,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 195,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": [
+    "bouts!row 2 category_type: 'Female Kumite' is not among the options of codebook field category_type (open list)"
+   ]
+  },
+  {
+   "workbook": "examples/illustrative_bout/illustrative_bout_time_motion.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 7131,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 170,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 170,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 1,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 6961,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 137,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 411,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 138,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 998,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 998,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 302,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 94,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 188,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 188,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 94,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 302,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/real_bouts/boxing/real_bout_combined.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 19087,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 170,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 170,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 1,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 18917,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 106,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 318,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 672,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 4244,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 4242,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 639,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 536,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 539,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 539,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 639,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/boxing/scripted_bout_combined.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 5611,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 170,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 170,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 1,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 5441,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 106,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 318,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 232,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 793,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 793,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 199,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 84,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 87,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 87,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 199,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/boxing/scripted_bout_technical_tactical.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 5211,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 170,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 170,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 1,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 5041,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 106,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 318,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 164,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 697,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 697,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 163,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 84,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 87,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 87,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 163,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/boxing/scripted_bout_time_motion.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 7446,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 170,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 170,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 1,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 7276,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 106,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 318,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 167,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 1092,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 1092,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 338,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 99,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 207,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 207,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 108,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 338,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/custom/scripted_bout_combined.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 5482,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "a Studio protocol has only question columns": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 5311,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 62,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 186,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 210,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 705,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 705,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 169,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 84,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 87,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 87,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 169,
+     "failures": []
+    },
+    "a Studio workbook carries its protocol with the declared hash": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/custom/scripted_bout_technical_tactical.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 4994,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "a Studio protocol has only question columns": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 4823,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 62,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 186,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 126,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 585,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 585,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 125,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 84,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 87,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 87,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 125,
+     "failures": []
+    },
+    "a Studio workbook carries its protocol with the declared hash": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/custom/scripted_bout_time_motion.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 7598,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "a Studio protocol has only question columns": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 7427,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 62,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 186,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 183,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 1116,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 1116,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 346,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 99,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 207,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 207,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 108,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 346,
+     "failures": []
+    },
+    "a Studio workbook carries its protocol with the declared hash": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/kickboxing/scripted_bout_combined.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 6454,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 6283,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 192,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 576,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 278,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 939,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 939,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 245,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 84,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 87,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 87,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 245,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/kickboxing/scripted_bout_technical_tactical.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 6054,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 5883,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 192,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 576,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 210,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 843,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 843,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 209,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 84,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 87,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 87,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 209,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/kickboxing/scripted_bout_time_motion.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 7984,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 7813,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 192,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 576,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 167,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 1092,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 1092,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 338,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 99,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 207,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 207,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 108,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 338,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/taekwondo/scripted_bout_combined.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 6550,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 6379,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 202,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 606,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 278,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 1075,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 1075,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 245,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 86,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 89,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 89,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 245,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/taekwondo/scripted_bout_gam_jeom.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 3637,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 3466,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 202,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 606,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 107,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 253,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 253,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 90,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 13,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 14,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 16,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 90,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/taekwondo/scripted_bout_technical_tactical.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 6150,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 5979,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 202,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 606,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 210,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 979,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 979,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 209,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 86,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 89,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 89,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 3,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 209,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  },
+  {
+   "workbook": "examples/scripted_bouts/taekwondo/scripted_bout_time_motion.xlsx",
+   "checks": {
+    "file opens as a workbook": {
+     "examined": 1,
+     "failures": []
+    },
+    "sheets and their order": {
+     "examined": 1,
+     "failures": []
+    },
+    "no cell holds a formula": {
+     "examined": 8034,
+     "failures": []
+    },
+    "columns and their order": {
+     "examined": 14,
+     "failures": []
+    },
+    "about lists its properties": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.file_format": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.schema_version": {
+     "examined": 1,
+     "failures": []
+    },
+    "about.sessions and about.events count the rows": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary declares each column once": {
+     "examined": 171,
+     "failures": []
+    },
+    "dictionary covers exactly the columns": {
+     "examined": 1,
+     "failures": []
+    },
+    "dictionary type, unit and origin follow the schema": {
+     "examined": 169,
+     "failures": []
+    },
+    "dictionary values follow the schema": {
+     "examined": 122,
+     "failures": []
+    },
+    "dictionary types and origins are known": {
+     "examined": 171,
+     "failures": []
+    },
+    "the sport's own columns follow recorded_at": {
+     "examined": 1,
+     "failures": []
+    },
+    "each sport column has its field key and the declared form": {
+     "examined": 2,
+     "failures": []
+    },
+    "each cell has the type of its column": {
+     "examined": 7863,
+     "failures": []
+    },
+    "codebook lists each code once": {
+     "examined": 202,
+     "failures": []
+    },
+    "no missing-value mark in the codebook": {
+     "examined": 606,
+     "failures": []
+    },
+    "every value of a column with fixed values is one of them": {
+     "examined": 167,
+     "failures": []
+    },
+    "no missing-value mark in a coded column": {
+     "examined": 1092,
+     "failures": []
+    },
+    "every coded value is in the codebook": {
+     "examined": 1092,
+     "failures": []
+    },
+    "session_key is unique and not empty in bouts": {
+     "examined": 1,
+     "failures": []
+    },
+    "every session_key of a row exists in bouts": {
+     "examined": 338,
+     "failures": []
+    },
+    "event_id is unique and increasing in each session": {
+     "examined": 99,
+     "failures": []
+    },
+    "bouts.n_events counts the rows of events": {
+     "examined": 1,
+     "failures": []
+    },
+    "end_frame is not before start_frame": {
+     "examined": 207,
+     "failures": []
+    },
+    "start_s is start_frame / fps at the declared rounding": {
+     "examined": 207,
+     "failures": []
+    },
+    "end_s is end_frame / fps at the declared rounding": {
+     "examined": 108,
+     "failures": []
+    },
+    "athlete_side and athlete agree with bouts": {
+     "examined": 338,
+     "failures": []
+    },
+    "a built-in sport has no protocol": {
+     "examined": 1,
+     "failures": []
+    }
+   },
+   "warnings": []
+  }
+ ],
+ "checks": 511,
+ "passed": 511
+}

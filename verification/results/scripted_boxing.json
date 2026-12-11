@@ -1,0 +1,367 @@
+{
+ "sport": "boxing",
+ "entry": {
+  "combined": {
+   "entries": 84,
+   "entries_with_a_row": 84,
+   "answers": 141,
+   "found": 141,
+   "differences": []
+  },
+  "time_motion": {
+   "entries": 99,
+   "entries_with_a_row": 99,
+   "answers": 99,
+   "found": 99,
+   "differences": []
+  },
+  "technical_tactical": {
+   "entries": 84,
+   "entries_with_a_row": 84,
+   "answers": 141,
+   "found": 141,
+   "differences": []
+  }
+ },
+ "round_trip": {
+  "combined": {
+   "rows": 84,
+   "fields": 1176,
+   "preserved": 1176,
+   "mismatches": [],
+   "levels_migrated_before_export": 0,
+   "bout_fields": 40,
+   "bout_fields_preserved": 40,
+   "bout_mismatches": [],
+   "sport_fields": {
+    "round": {
+     "with_a_value": 84,
+     "read_back": 84
+    },
+    "target": {
+     "with_a_value": 17,
+     "read_back": 17
+    }
+   },
+   "written": true,
+   "questions": [],
+   "export_again_differences": [],
+   "same_as_export_again": true,
+   "stored_differences": [],
+   "same_as_stored": true,
+   "stored_program": "Karlos 1.0.1",
+   "fps": 29.97
+  },
+  "time_motion": {
+   "rows": 99,
+   "fields": 1386,
+   "preserved": 1386,
+   "mismatches": [],
+   "levels_migrated_before_export": 0,
+   "bout_fields": 42,
+   "bout_fields_preserved": 42,
+   "bout_mismatches": [],
+   "sport_fields": {
+    "round": {
+     "with_a_value": 99,
+     "read_back": 99
+    }
+   },
+   "written": true,
+   "questions": [],
+   "export_again_differences": [],
+   "same_as_export_again": true,
+   "stored_differences": [],
+   "same_as_stored": true,
+   "stored_program": "Karlos 1.0.1",
+   "fps": 29.97
+  },
+  "technical_tactical": {
+   "rows": 84,
+   "fields": 1176,
+   "preserved": 1176,
+   "mismatches": [],
+   "levels_migrated_before_export": 0,
+   "bout_fields": 40,
+   "bout_fields_preserved": 40,
+   "bout_mismatches": [],
+   "sport_fields": {
+    "round": {
+     "with_a_value": 84,
+     "read_back": 84
+    },
+    "target": {
+     "with_a_value": 17,
+     "read_back": 17
+    }
+   },
+   "written": true,
+   "questions": [],
+   "export_again_differences": [],
+   "same_as_export_again": true,
+   "stored_differences": [],
+   "same_as_stored": true,
+   "stored_program": "Karlos 1.0.1",
+   "fps": 29.97
+  }
+ },
+ "calculations": {
+  "combined": {
+   "workbook": "scripted_bout_combined.xlsx",
+   "sport": "box",
+   "modes": [
+    "complete"
+   ],
+   "sections": {
+    "events": {
+     "checks": 756,
+     "reproduced": 756,
+     "by_column": {
+      "start_s": 84,
+      "active_time_s": 84,
+      "period": 84,
+      "points": 84,
+      "points_a": 84,
+      "points_b": 84,
+      "lead": 84,
+      "sanctions_a": 84,
+      "sanctions_b": 84
+     },
+     "differences": []
+    },
+    "bouts": {
+     "checks": 11,
+     "reproduced": 11,
+     "by_column": {
+      "fight_duration_s": 1,
+      "n_events": 1,
+      "points_a_final": 1,
+      "points_b_final": 1,
+      "tm_derive": 1,
+      "stopped_time_s": 1,
+      "active_time_s": 1,
+      "athlete_a_stopped_time_s": 1,
+      "athlete_a_active_time_s": 1,
+      "athlete_b_stopped_time_s": 1,
+      "athlete_b_active_time_s": 1
+     },
+     "differences": []
+    },
+    "rounds_and_marks": {
+     "checks": 9,
+     "reproduced": 9,
+     "by_column": {
+      "start_s": 3,
+      "end_s": 3,
+      "duration_s": 3
+     },
+     "differences": []
+    },
+    "time_motion": {
+     "checks": 160,
+     "reproduced": 160,
+     "by_column": {
+      "round_s": 8,
+      "fighting_periods": 8,
+      "mean_fighting_period_s": 8,
+      "without_phase_s": 8,
+      "agreement_pct": 8,
+      "frames_compared": 8,
+      "marked_intervals_total_s": 8,
+      "pause_after_s": 8,
+      "state": 24,
+      "time_s": 24,
+      "pct_of_round": 24,
+      "pct_of_observed": 24
+     },
+     "differences": []
+    },
+    "technical_tactical": {
+     "checks": 80,
+     "reproduced": 80,
+     "by_column": {
+      "value": 10,
+      "n": 70
+     },
+     "differences": []
+    }
+   },
+   "checks": 1016,
+   "reproduced": 1016
+  },
+  "time_motion": {
+   "workbook": "scripted_bout_time_motion.xlsx",
+   "sport": "box",
+   "modes": [
+    "time_motion"
+   ],
+   "sections": {
+    "events": {
+     "checks": 891,
+     "reproduced": 891,
+     "by_column": {
+      "start_s": 99,
+      "active_time_s": 99,
+      "period": 99,
+      "points": 99,
+      "points_a": 99,
+      "points_b": 99,
+      "lead": 99,
+      "sanctions_a": 99,
+      "sanctions_b": 99
+     },
+     "differences": []
+    },
+    "bouts": {
+     "checks": 11,
+     "reproduced": 11,
+     "by_column": {
+      "fight_duration_s": 1,
+      "n_events": 1,
+      "points_a_final": 1,
+      "points_b_final": 1,
+      "tm_derive": 1,
+      "stopped_time_s": 1,
+      "active_time_s": 1,
+      "athlete_a_stopped_time_s": 1,
+      "athlete_a_active_time_s": 1,
+      "athlete_b_stopped_time_s": 1,
+      "athlete_b_active_time_s": 1
+     },
+     "differences": []
+    },
+    "rounds_and_marks": {
+     "checks": 126,
+     "reproduced": 126,
+     "by_column": {
+      "start_s": 9,
+      "end_s": 9,
+      "duration_s": 9,
+      "state": 99
+     },
+     "differences": []
+    },
+    "time_motion": {
+     "checks": 952,
+     "reproduced": 952,
+     "by_column": {
+      "round_s": 8,
+      "fighting_periods": 8,
+      "mean_fighting_period_s": 8,
+      "without_phase_s": 8,
+      "agreement_pct": 8,
+      "frames_compared": 8,
+      "marked_intervals_total_s": 8,
+      "pause_after_s": 8,
+      "state": 123,
+      "time_s": 24,
+      "pct_of_round": 24,
+      "pct_of_observed": 24,
+      "interval_n": 99,
+      "state_key": 99,
+      "start_frame": 99,
+      "end_frame": 99,
+      "start_s": 99,
+      "end_s": 99,
+      "duration_s": 99
+     },
+     "differences": []
+    },
+    "technical_tactical": {
+     "checks": 0,
+     "reproduced": 0,
+     "by_column": {},
+     "differences": []
+    }
+   },
+   "checks": 1980,
+   "reproduced": 1980
+  },
+  "technical_tactical": {
+   "workbook": "scripted_bout_technical_tactical.xlsx",
+   "sport": "box",
+   "modes": [
+    "technical_tactical"
+   ],
+   "sections": {
+    "events": {
+     "checks": 756,
+     "reproduced": 756,
+     "by_column": {
+      "start_s": 84,
+      "active_time_s": 84,
+      "period": 84,
+      "points": 84,
+      "points_a": 84,
+      "points_b": 84,
+      "lead": 84,
+      "sanctions_a": 84,
+      "sanctions_b": 84
+     },
+     "differences": []
+    },
+    "bouts": {
+     "checks": 11,
+     "reproduced": 11,
+     "by_column": {
+      "fight_duration_s": 1,
+      "n_events": 1,
+      "points_a_final": 1,
+      "points_b_final": 1,
+      "tm_derive": 1,
+      "stopped_time_s": 1,
+      "active_time_s": 1,
+      "athlete_a_stopped_time_s": 1,
+      "athlete_a_active_time_s": 1,
+      "athlete_b_stopped_time_s": 1,
+      "athlete_b_active_time_s": 1
+     },
+     "differences": []
+    },
+    "rounds_and_marks": {
+     "checks": 9,
+     "reproduced": 9,
+     "by_column": {
+      "start_s": 3,
+      "end_s": 3,
+      "duration_s": 3
+     },
+     "differences": []
+    },
+    "time_motion": {
+     "checks": 0,
+     "reproduced": 0,
+     "by_column": {},
+     "differences": []
+    },
+    "technical_tactical": {
+     "checks": 76,
+     "reproduced": 76,
+     "by_column": {
+      "value": 6,
+      "n": 70
+     },
+     "differences": []
+    }
+   },
+   "checks": 852,
+   "reproduced": 852
+  }
+ },
+ "gam_jeom_rows": {},
+ "totals": {
+  "entries": 267,
+  "entries_with_a_row": 267,
+  "answers": 381,
+  "answers_found": 381,
+  "fields": 3738,
+  "fields_preserved": 3738,
+  "bout_fields": 122,
+  "bout_fields_preserved": 122,
+  "sport_fields": 301,
+  "sport_fields_read_back": 301,
+  "values": 3848,
+  "values_reproduced": 3848
+ },
+ "totals_extra_records": null
+}
