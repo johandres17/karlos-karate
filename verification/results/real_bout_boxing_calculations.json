@@ -1,0 +1,89 @@
+{
+ "records": [
+  {
+   "workbook": "real_bout_combined.xlsx",
+   "sport": "box",
+   "modes": [
+    "complete"
+   ],
+   "sections": {
+    "events": {
+     "checks": 4824,
+     "reproduced": 4824,
+     "by_column": {
+      "start_s": 536,
+      "active_time_s": 536,
+      "period": 536,
+      "points": 536,
+      "points_a": 536,
+      "points_b": 536,
+      "lead": 536,
+      "sanctions_a": 536,
+      "sanctions_b": 536
+     },
+     "differences": []
+    },
+    "bouts": {
+     "checks": 11,
+     "reproduced": 11,
+     "by_column": {
+      "fight_duration_s": 1,
+      "n_events": 1,
+      "points_a_final": 1,
+      "points_b_final": 1,
+      "tm_derive": 1,
+      "stopped_time_s": 1,
+      "active_time_s": 1,
+      "athlete_a_stopped_time_s": 1,
+      "athlete_a_active_time_s": 1,
+      "athlete_b_stopped_time_s": 1,
+      "athlete_b_active_time_s": 1
+     },
+     "differences": []
+    },
+    "rounds_and_marks": {
+     "checks": 9,
+     "reproduced": 9,
+     "by_column": {
+      "start_s": 3,
+      "end_s": 3,
+      "duration_s": 3
+     },
+     "differences": []
+    },
+    "time_motion": {
+     "checks": 160,
+     "reproduced": 160,
+     "by_column": {
+      "round_s": 8,
+      "fighting_periods": 8,
+      "mean_fighting_period_s": 8,
+      "without_phase_s": 8,
+      "agreement_pct": 8,
+      "frames_compared": 8,
+      "marked_intervals_total_s": 8,
+      "pause_after_s": 8,
+      "state": 24,
+      "time_s": 24,
+      "pct_of_round": 24,
+      "pct_of_observed": 24
+     },
+     "differences": []
+    },
+    "technical_tactical": {
+     "checks": 68,
+     "reproduced": 68,
+     "by_column": {
+      "value": 10,
+      "n": 58
+     },
+     "differences": []
+    }
+   },
+   "checks": 5072,
+   "reproduced": 5072
+  }
+ ],
+ "values": 5072,
+ "reproduced": 5072
+}

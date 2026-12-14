@@ -1,0 +1,907 @@
+{
+ "compared": 128,
+ "matched": 128,
+ "results": [
+  {
+   "where": "events",
+   "column": "rows",
+   "written": 16,
+   "expected": 16,
+   "ok": true
+  },
+  {
+   "where": "A1",
+   "column": "start_s",
+   "written": 14,
+   "expected": 14.0,
+   "ok": true
+  },
+  {
+   "where": "A1",
+   "column": "active_time_s",
+   "written": 10,
+   "expected": 10.0,
+   "ok": true
+  },
+  {
+   "where": "A1",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "A1",
+   "column": "points",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A1",
+   "column": "points_a",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A1",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A1",
+   "column": "lead",
+   "written": -1,
+   "expected": -1,
+   "ok": true
+  },
+  {
+   "where": "A2",
+   "column": "start_s",
+   "written": 16,
+   "expected": 16.0,
+   "ok": true
+  },
+  {
+   "where": "A2",
+   "column": "active_time_s",
+   "written": 12,
+   "expected": 12.0,
+   "ok": true
+  },
+  {
+   "where": "A2",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "A2",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A2",
+   "column": "points_a",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A2",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A2",
+   "column": "lead",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A3",
+   "column": "start_s",
+   "written": 28,
+   "expected": 28.0,
+   "ok": true
+  },
+  {
+   "where": "A3",
+   "column": "active_time_s",
+   "written": 14,
+   "expected": 14.0,
+   "ok": true
+  },
+  {
+   "where": "A3",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "A3",
+   "column": "points",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "A3",
+   "column": "points_a",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A3",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A3",
+   "column": "lead",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A4",
+   "column": "start_s",
+   "written": 36,
+   "expected": 36.0,
+   "ok": true
+  },
+  {
+   "where": "A4",
+   "column": "active_time_s",
+   "written": 22,
+   "expected": 22.0,
+   "ok": true
+  },
+  {
+   "where": "A4",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "A4",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A4",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "A4",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A4",
+   "column": "lead",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "A5",
+   "column": "start_s",
+   "written": 76.96,
+   "expected": 76.96,
+   "ok": true
+  },
+  {
+   "where": "A5",
+   "column": "active_time_s",
+   "written": 58.96,
+   "expected": 58.96,
+   "ok": true
+  },
+  {
+   "where": "A5",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "A5",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A5",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "A5",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A5",
+   "column": "lead",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "A6",
+   "column": "start_s",
+   "written": 78,
+   "expected": 78.0,
+   "ok": true
+  },
+  {
+   "where": "A6",
+   "column": "active_time_s",
+   "written": 60,
+   "expected": 60.0,
+   "ok": true
+  },
+  {
+   "where": "A6",
+   "column": "period",
+   "written": "Minute_2",
+   "expected": "Minute_2",
+   "ok": true
+  },
+  {
+   "where": "A6",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A6",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "A6",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A6",
+   "column": "lead",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "A7",
+   "column": "start_s",
+   "written": 198,
+   "expected": 198.0,
+   "ok": true
+  },
+  {
+   "where": "A7",
+   "column": "active_time_s",
+   "written": 180,
+   "expected": 180.0,
+   "ok": true
+  },
+  {
+   "where": "A7",
+   "column": "period",
+   "written": "Minute_4",
+   "expected": "Minute_4",
+   "ok": true
+  },
+  {
+   "where": "A7",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A7",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "A7",
+   "column": "points_b",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "A7",
+   "column": "lead",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "A8",
+   "column": "start_s",
+   "written": 199,
+   "expected": 199.0,
+   "ok": true
+  },
+  {
+   "where": "A8",
+   "column": "active_time_s",
+   "written": 181,
+   "expected": 181.0,
+   "ok": true
+  },
+  {
+   "where": "A8",
+   "column": "period",
+   "written": "Atoshibaraku",
+   "expected": "Atoshibaraku",
+   "ok": true
+  },
+  {
+   "where": "A8",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "A8",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "A8",
+   "column": "points_b",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "A8",
+   "column": "lead",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "B1",
+   "column": "start_s",
+   "written": 12,
+   "expected": 12.0,
+   "ok": true
+  },
+  {
+   "where": "B1",
+   "column": "active_time_s",
+   "written": 8,
+   "expected": 8.0,
+   "ok": true
+  },
+  {
+   "where": "B1",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "B1",
+   "column": "points",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "B1",
+   "column": "points_a",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B1",
+   "column": "points_b",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B1",
+   "column": "lead",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B8",
+   "column": "start_s",
+   "written": 18,
+   "expected": 18.0,
+   "ok": true
+  },
+  {
+   "where": "B8",
+   "column": "active_time_s",
+   "written": 14,
+   "expected": 14.0,
+   "ok": true
+  },
+  {
+   "where": "B8",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "B8",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B8",
+   "column": "points_a",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "B8",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "B8",
+   "column": "lead",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B7",
+   "column": "start_s",
+   "written": 33.2,
+   "expected": 33.2,
+   "ok": true
+  },
+  {
+   "where": "B7",
+   "column": "active_time_s",
+   "written": 23.2,
+   "expected": 23.2,
+   "ok": true
+  },
+  {
+   "where": "B7",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "B7",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B7",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "B7",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "B7",
+   "column": "lead",
+   "written": -3,
+   "expected": -3,
+   "ok": true
+  },
+  {
+   "where": "B2",
+   "column": "start_s",
+   "written": 34,
+   "expected": 34.0,
+   "ok": true
+  },
+  {
+   "where": "B2",
+   "column": "active_time_s",
+   "written": 24,
+   "expected": 24.0,
+   "ok": true
+  },
+  {
+   "where": "B2",
+   "column": "period",
+   "written": "Minute_1",
+   "expected": "Minute_1",
+   "ok": true
+  },
+  {
+   "where": "B2",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B2",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "B2",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "B2",
+   "column": "lead",
+   "written": -3,
+   "expected": -3,
+   "ok": true
+  },
+  {
+   "where": "B3",
+   "column": "start_s",
+   "written": 80,
+   "expected": 80.0,
+   "ok": true
+  },
+  {
+   "where": "B3",
+   "column": "active_time_s",
+   "written": 62,
+   "expected": 62.0,
+   "ok": true
+  },
+  {
+   "where": "B3",
+   "column": "period",
+   "written": "Minute_2",
+   "expected": "Minute_2",
+   "ok": true
+  },
+  {
+   "where": "B3",
+   "column": "points",
+   "written": 2,
+   "expected": 2,
+   "ok": true
+  },
+  {
+   "where": "B3",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "B3",
+   "column": "points_b",
+   "written": 1,
+   "expected": 1,
+   "ok": true
+  },
+  {
+   "where": "B3",
+   "column": "lead",
+   "written": -3,
+   "expected": -3,
+   "ok": true
+  },
+  {
+   "where": "B4",
+   "column": "start_s",
+   "written": 120,
+   "expected": 120.0,
+   "ok": true
+  },
+  {
+   "where": "B4",
+   "column": "active_time_s",
+   "written": 102,
+   "expected": 102.0,
+   "ok": true
+  },
+  {
+   "where": "B4",
+   "column": "period",
+   "written": "Minute_2",
+   "expected": "Minute_2",
+   "ok": true
+  },
+  {
+   "where": "B4",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B4",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "B4",
+   "column": "points_b",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "B4",
+   "column": "lead",
+   "written": -1,
+   "expected": -1,
+   "ok": true
+  },
+  {
+   "where": "B5",
+   "column": "start_s",
+   "written": 122.44,
+   "expected": 122.44,
+   "ok": true
+  },
+  {
+   "where": "B5",
+   "column": "active_time_s",
+   "written": 104.44,
+   "expected": 104.44,
+   "ok": true
+  },
+  {
+   "where": "B5",
+   "column": "period",
+   "written": "Minute_2",
+   "expected": "Minute_2",
+   "ok": true
+  },
+  {
+   "where": "B5",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B5",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "B5",
+   "column": "points_b",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "B5",
+   "column": "lead",
+   "written": -1,
+   "expected": -1,
+   "ok": true
+  },
+  {
+   "where": "B6",
+   "column": "start_s",
+   "written": 124.88,
+   "expected": 124.88,
+   "ok": true
+  },
+  {
+   "where": "B6",
+   "column": "active_time_s",
+   "written": 106.88,
+   "expected": 106.88,
+   "ok": true
+  },
+  {
+   "where": "B6",
+   "column": "period",
+   "written": "Minute_2",
+   "expected": "Minute_2",
+   "ok": true
+  },
+  {
+   "where": "B6",
+   "column": "points",
+   "written": 0,
+   "expected": 0,
+   "ok": true
+  },
+  {
+   "where": "B6",
+   "column": "points_a",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "B6",
+   "column": "points_b",
+   "written": 3,
+   "expected": 3,
+   "ok": true
+  },
+  {
+   "where": "B6",
+   "column": "lead",
+   "written": -1,
+   "expected": -1,
+   "ok": true
+  },
+  {
+   "where": "bout",
+   "column": "fight_duration_s",
+   "written": 200,
+   "expected": 200.0,
+   "ok": true
+  },
+  {
+   "where": "bout",
+   "column": "stopped_time_s",
+   "written": 18,
+   "expected": 18.0,
+   "ok": true
+  },
+  {
+   "where": "bout",
+   "column": "active_time_s",
+   "written": 182,
+   "expected": 182.0,
+   "ok": true
+  },
+  {
+   "where": "tm_rounds AKA",
+   "column": "round_s",
+   "written": 200.04,
+   "expected": 200.04,
+   "ok": true
+  },
+  {
+   "where": "tm_rounds AKA",
+   "column": "fighting_periods",
+   "written": 4,
+   "expected": 4,
+   "ok": true
+  },
+  {
+   "where": "tm_rounds AKA",
+   "column": "mean_fighting_period_s",
+   "written": 0.97,
+   "expected": 0.97,
+   "ok": true
+  },
+  {
+   "where": "tm_rounds AO",
+   "column": "round_s",
+   "written": 200.04,
+   "expected": 200.04,
+   "ok": true
+  },
+  {
+   "where": "tm_rounds AO",
+   "column": "fighting_periods",
+   "written": 5,
+   "expected": 5,
+   "ok": true
+  },
+  {
+   "where": "tm_rounds AO",
+   "column": "mean_fighting_period_s",
+   "written": 1.03,
+   "expected": 1.03,
+   "ok": true
+  },
+  {
+   "where": "tm_states AKA",
+   "column": "fighting",
+   "written": 3.88,
+   "expected": 3.88,
+   "ok": true
+  },
+  {
+   "where": "tm_states AKA",
+   "column": "stoppage",
+   "written": 18.08,
+   "expected": 18.08,
+   "ok": true
+  },
+  {
+   "where": "tm_states AKA",
+   "column": "non_fighting",
+   "written": 178.08,
+   "expected": 178.08,
+   "ok": true
+  },
+  {
+   "where": "tm_states AO",
+   "column": "fighting",
+   "written": 5.16,
+   "expected": 5.16,
+   "ok": true
+  },
+  {
+   "where": "tm_states AO",
+   "column": "stoppage",
+   "written": 18.08,
+   "expected": 18.08,
+   "ok": true
+  },
+  {
+   "where": "tm_states AO",
+   "column": "non_fighting",
+   "written": 176.8,
+   "expected": 176.8,
+   "ok": true
+  }
+ ],
+ "fps": 25,
+ "bout": [
+  100,
+  5100
+ ]
+}

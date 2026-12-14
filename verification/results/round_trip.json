@@ -1,0 +1,83 @@
+{
+ "records": {
+  "combined": {
+   "rows": 143,
+   "fields": 2002,
+   "preserved": 2002,
+   "mismatches": [],
+   "levels_migrated_before_export": 3,
+   "bout_fields": 40,
+   "bout_fields_preserved": 40,
+   "bout_mismatches": [],
+   "sport_fields": {
+    "round": {
+     "with_a_value": 143,
+     "read_back": 143
+    },
+    "base_technique": {
+     "with_a_value": 41,
+     "read_back": 41
+    }
+   },
+   "written": true,
+   "questions": [],
+   "export_again_differences": [],
+   "same_as_export_again": true,
+   "stored_differences": [],
+   "same_as_stored": true,
+   "stored_program": "Karlos 1.0.1",
+   "fps": 29.97002997002997
+  },
+  "technical_tactical": {
+   "rows": 125,
+   "fields": 1750,
+   "preserved": 1750,
+   "mismatches": [],
+   "levels_migrated_before_export": 3,
+   "bout_fields": 40,
+   "bout_fields_preserved": 40,
+   "bout_mismatches": [],
+   "sport_fields": {
+    "round": {
+     "with_a_value": 125,
+     "read_back": 125
+    },
+    "base_technique": {
+     "with_a_value": 41,
+     "read_back": 41
+    }
+   },
+   "written": true,
+   "questions": [],
+   "export_again_differences": [],
+   "same_as_export_again": true,
+   "stored_differences": [],
+   "same_as_stored": true,
+   "stored_program": "Karlos 1.0.1",
+   "fps": 29.97002997002997
+  },
+  "time_motion": {
+   "rows": 94,
+   "fields": 1316,
+   "preserved": 1316,
+   "mismatches": [],
+   "levels_migrated_before_export": 0,
+   "bout_fields": 40,
+   "bout_fields_preserved": 40,
+   "bout_mismatches": [],
+   "sport_fields": {},
+   "written": true,
+   "questions": [],
+   "export_again_differences": [],
+   "same_as_export_again": true,
+   "stored_differences": [],
+   "same_as_stored": true,
+   "stored_program": "Karlos 1.0.1",
+   "fps": 29.97002997002997
+  }
+ },
+ "fields": 5068,
+ "preserved": 5068,
+ "bout_fields": 120,
+ "bout_fields_preserved": 120
+}

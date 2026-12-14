@@ -1,0 +1,54 @@
+{
+ "session": "illustrative_bout_combined.karlos",
+ "fps": 29.97002997002997,
+ "thresholds": {
+  "1": {
+   "AKA": {
+    "interval_s": 369.97,
+    "fighting_periods": 16,
+    "mean_fighting_period_s": 3.5,
+    "fighting_s": 55.96,
+    "fighting_pct": 15.1
+   },
+   "AO": {
+    "interval_s": 369.97,
+    "fighting_periods": 19,
+    "mean_fighting_period_s": 2.78,
+    "fighting_s": 52.89,
+    "fighting_pct": 14.3
+   }
+  },
+  "2": {
+   "AKA": {
+    "interval_s": 369.97,
+    "fighting_periods": 14,
+    "mean_fighting_period_s": 4.28,
+    "fighting_s": 59.86,
+    "fighting_pct": 16.2
+   },
+   "AO": {
+    "interval_s": 369.97,
+    "fighting_periods": 14,
+    "mean_fighting_period_s": 4.39,
+    "fighting_s": 61.43,
+    "fighting_pct": 16.6
+   }
+  },
+  "3": {
+   "AKA": {
+    "interval_s": 369.97,
+    "fighting_periods": 13,
+    "mean_fighting_period_s": 4.83,
+    "fighting_s": 62.8,
+    "fighting_pct": 17
+   },
+   "AO": {
+    "interval_s": 369.97,
+    "fighting_periods": 14,
+    "mean_fighting_period_s": 4.39,
+    "fighting_s": 61.43,
+    "fighting_pct": 16.6
+   }
+  }
+ }
+}

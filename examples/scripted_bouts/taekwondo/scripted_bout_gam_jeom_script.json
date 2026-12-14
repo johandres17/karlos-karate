@@ -1,0 +1,137 @@
+{
+ "sport": "taekwondo",
+ "analysis": "complete",
+ "rounds": [
+  [
+   300,
+   3300
+  ]
+ ],
+ "entries": [
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 408,
+   "offset": 450,
+   "answers": [
+    "bloqueo",
+    "K:Arm Block",
+    "S:Right",
+    "R:Foul",
+    "A:Crossing the Boundary Line"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "sanction",
+   "onset": 848,
+   "offset": 912,
+   "answers": [
+    "parada",
+    "P:Gam-jeom",
+    "A:Hitting the Head with the Hand"
+   ],
+   "rows_created": 2,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1216,
+   "offset": 1229,
+   "answers": [
+    "bloqueo",
+    "K:Arm Block",
+    "S:Neutral",
+    "R:Foul",
+    "A:Kicking Below the Waist"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "sanction_last",
+   "onset": 1631,
+   "offset": 1739,
+   "answers": [
+    "parada",
+    "P:Gam-jeom (passivity, last 10 s)",
+    "A:Grabbing or Pushing"
+   ],
+   "rows_created": 2,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2028,
+   "offset": 2064,
+   "answers": [
+    "T:Indirect Attack",
+    "F:TURNING KICKS",
+    "K:Dwi-chagi",
+    "S:Right",
+    "Z:Head",
+    "R:Foul",
+    "A:Attacking the Fallen Opponent"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 600,
+   "offset": 630,
+   "answers": [
+    "D:Cut",
+    "F:PUNCHES",
+    "S:Neutral",
+    "R:Score"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "sanction_last",
+   "onset": 1043,
+   "offset": 1116,
+   "answers": [
+    "parada",
+    "P:Gam-jeom (passivity, last 10 s)",
+    "A:Attacking After Kal-yeo"
+   ],
+   "rows_created": 2,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1427,
+   "offset": 1434,
+   "answers": [
+    "K:Feint",
+    "M:Upper Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "sanction",
+   "onset": 1833,
+   "offset": 1907,
+   "answers": [
+    "parada",
+    "P:Gam-jeom",
+    "A:Butting or Knee Attack"
+   ],
+   "rows_created": 2,
+   "rows_renamed": 0
+  }
+ ]
+}

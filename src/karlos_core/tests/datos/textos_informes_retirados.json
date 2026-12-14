@@ -1,0 +1,90 @@
+{
+  "dialog.relatorio_titulo": {
+    "es": "Informe del entrenador — {nome}",
+    "en": "Coach Report — {nome}",
+    "fr": "Rapport de l'entraîneur — {nome}",
+    "pt": "Relatório do Treinador — {nome}",
+    "it": "Rapporto dell'allenatore — {nome}",
+    "ja": "コーチレポート — {nome}"
+  },
+  "hub.ctx_report": {
+    "es": "Ver Reporte",
+    "en": "View Report",
+    "fr": "Voir le Rapport",
+    "pt": "Ver relatório",
+    "it": "Vedi Report",
+    "ja": "レポートを見る"
+  },
+  "hub.tt_report": {
+    "es": "Ver Reporte",
+    "en": "View Report",
+    "fr": "Voir le Rapport",
+    "pt": "Ver relatório",
+    "it": "Vedi Report",
+    "ja": "レポートを見る"
+  },
+  "dialog.not_completed": {
+    "es": "No Completado",
+    "en": "Not Completed",
+    "fr": "Non Terminé",
+    "pt": "Não Concluído",
+    "it": "Non Completato",
+    "ja": "未完了"
+  },
+  "dialog.not_completed_msg": {
+    "es": "Esta sesión aún no ha sido completamente analizada.\nCompleta ambos pases de atleta antes de ver el reporte.",
+    "en": "This session has not been fully analyzed yet.\nComplete both athlete passes before viewing the report.",
+    "fr": "Cette session n'a pas encore été entièrement analysée.\nTerminez les deux passes d'athlète avant de voir le rapport.",
+    "pt": "Esta sessão ainda não foi totalmente analisada.\nComplete ambas as passagens de atleta antes de ver o relatório.",
+    "it": "Questa sessione non è stata ancora completamente analizzata.\nCompleta entrambi i passaggi atleta prima di visualizzare il report.",
+    "ja": "このセッションはまだ完全に分析されていません。\nレポートを表示する前に両方の選手パスを完了してください。"
+  },
+  "toolbar.view_report": {
+    "es": "Ver Reporte",
+    "en": "View Report",
+    "fr": "Voir Rapport",
+    "pt": "Ver relatório",
+    "it": "Vedi Report",
+    "ja": "レポート表示"
+  },
+  "dialog.informe_fallo": {
+    "es": "No se pudo generar el informe",
+    "en": "The report could not be built",
+    "fr": "Le rapport n'a pas pu être généré",
+    "pt": "Não foi possível gerar o relatório",
+    "it": "Impossibile generare il rapporto",
+    "ja": "レポートを生成できませんでした"
+  },
+  "dialog.pdf_guardar": {
+    "es": "Exportar el informe a PDF",
+    "en": "Export report to PDF",
+    "fr": "Exporter le rapport en PDF",
+    "pt": "Exportar o relatório para PDF",
+    "it": "Esportare il rapporto in PDF",
+    "ja": "レポートを PDF に書き出す"
+  },
+  "report.volver": {
+    "es": "Hub",
+    "en": "Hub",
+    "fr": "Hub",
+    "pt": "Hub",
+    "it": "Hub",
+    "ja": "Hub"
+  },
+  "report.exportar_pdf": {
+    "es": "Exportar PDF",
+    "en": "Export PDF",
+    "fr": "Exporter en PDF",
+    "pt": "Exportar PDF",
+    "it": "Esporta PDF",
+    "ja": "PDF を書き出す"
+  },
+  "dialog.sin_combate_abierto": {
+    "es": "No hay ningún combate abierto.",
+    "en": "No bout open.",
+    "fr": "Aucun combat ouvert.",
+    "pt": "Nenhum combate aberto.",
+    "it": "Nessun incontro aperto.",
+    "ja": "開いている試合がありません。"
+  }
+}

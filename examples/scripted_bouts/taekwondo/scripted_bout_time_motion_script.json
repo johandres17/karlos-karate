@@ -1,0 +1,812 @@
+{
+ "sport": "taekwondo",
+ "analysis": "time_motion",
+ "rounds": [
+  [
+   300,
+   3300
+  ],
+  [
+   3600,
+   6600
+  ],
+  [
+   6900,
+   9900
+  ]
+ ],
+ "entries": [
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 300,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 393,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 548,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 826,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 1092,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 1224,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 1498,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 1722,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 1748,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 1909,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 1986,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 2026,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 2064,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 2284,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 2525,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 2820,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 3069,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 3600,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 3801,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 3938,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 4111,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 4349,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 4469,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 4555,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 4836,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 5120,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 5300,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 5580,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 5622,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 5771,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 6008,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 6220,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 6289,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 6900,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 7008,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 7222,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 7262,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 7309,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 7535,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 7646,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 7677,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 7978,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 8210,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 8530,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 8790,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 9095,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 9316,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 9606,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AKA",
+   "kind": "phase",
+   "onset": 9849,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 304,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 620,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 903,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 1176,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 1413,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 1438,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 1697,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 1839,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 2145,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 2216,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 2257,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 2324,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 2580,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 2748,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 2910,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 3029,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 3202,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 3604,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 3759,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 3923,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 4180,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 4459,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 4542,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 4726,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 4926,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 5047,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 5127,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 5413,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 5659,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 5799,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 6027,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 6070,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 6323,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 6904,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 7193,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 7332,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 7559,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 7802,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 7979,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 8112,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 8293,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 8357,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 8534,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 8772,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 8863,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 9175,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 9311,
+   "answers": [
+    "stoppage"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 9423,
+   "answers": [
+    "non_fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 9641,
+   "answers": [
+    "fighting"
+   ]
+  },
+  {
+   "athlete": "AO",
+   "kind": "phase",
+   "onset": 9843,
+   "answers": [
+    "non_fighting"
+   ]
+  }
+ ]
+}

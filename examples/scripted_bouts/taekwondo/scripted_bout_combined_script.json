@@ -1,0 +1,1196 @@
+{
+ "sport": "taekwondo",
+ "analysis": "complete",
+ "rounds": [
+  [
+   300,
+   3300
+  ],
+  [
+   3600,
+   6600
+  ],
+  [
+   6900,
+   9900
+  ]
+ ],
+ "entries": [
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 408,
+   "offset": 450,
+   "answers": [
+    "T:Indirect Attack",
+    "F:PUNCHES",
+    "S:Neutral",
+    "R:Foul",
+    "A:Falling Down"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 648,
+   "offset": 658,
+   "answers": [
+    "contra",
+    "T:Subsequent Counterattack",
+    "F:PUNCHES",
+    "S:Left",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 816,
+   "offset": 829,
+   "answers": [
+    "T:Direct Attack",
+    "F:PUNCHES",
+    "S:Right",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1031,
+   "offset": 1065,
+   "answers": [
+    "bloqueo",
+    "K:Arm Block",
+    "S:Right",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1230,
+   "offset": 1260,
+   "answers": [
+    "T:Direct Attack",
+    "F:CIRCULAR KICKS",
+    "K:Narae-chagi",
+    "L:Front Leg",
+    "S:Left",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 1450,
+   "offset": 1523,
+   "answers": [
+    "parada",
+    "P:Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1606,
+   "offset": 1643,
+   "answers": [
+    "D:Dodge"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 1801,
+   "offset": 1831,
+   "answers": [
+    "D:Dodge"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 2027,
+   "offset": 2125,
+   "answers": [
+    "parada",
+    "P:Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2248,
+   "offset": 2254,
+   "answers": [
+    "D:Cut",
+    "F:TURNING KICKS",
+    "K:Dolgae-chagi",
+    "S:Neutral",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2444,
+   "offset": 2478,
+   "answers": [
+    "T:Direct Attack",
+    "F:PUNCHES",
+    "S:Neutral",
+    "R:Foul",
+    "A:Avoiding or Delaying the Match"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2617,
+   "offset": 2637,
+   "answers": [
+    "K:Feint",
+    "M:Lower Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 2837,
+   "offset": 2849,
+   "answers": [
+    "T:Direct Attack",
+    "F:PUNCHES",
+    "S:Left",
+    "R:Foul",
+    "A:Attacking the Fallen Opponent"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3020,
+   "offset": 3027,
+   "answers": [
+    "K:Feint",
+    "M:Lower Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3701,
+   "offset": 3708,
+   "answers": [
+    "D:Cut",
+    "F:TURNING KICKS",
+    "K:Dwi-huryeo-chagi",
+    "S:Left",
+    "Z:Head",
+    "R:Foul",
+    "A:Attacking the Fallen Opponent"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 3941,
+   "offset": 3981,
+   "answers": [
+    "D:Dodge"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4100,
+   "offset": 4130,
+   "answers": [
+    "D:Cut",
+    "F:NO TECHNIQUE"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4343,
+   "offset": 4362,
+   "answers": [
+    "T:Direct Attack",
+    "F:CIRCULAR KICKS",
+    "K:Narae-chagi",
+    "L:Front Leg",
+    "S:Neutral",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4527,
+   "offset": 4534,
+   "answers": [
+    "contra",
+    "T:Anticipatory Counterattack",
+    "F:NO TECHNIQUE"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 4733,
+   "offset": 4807,
+   "answers": [
+    "parada",
+    "P:Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 4948,
+   "offset": 4982,
+   "answers": [
+    "otra_accion",
+    "T:Melee",
+    "F:LINEAR KICKS",
+    "K:Ap-chagi",
+    "L:Front Leg",
+    "S:Left",
+    "Z:Head",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5131,
+   "offset": 5172,
+   "answers": [
+    "K:Feint",
+    "M:Lower Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5314,
+   "offset": 5342,
+   "answers": [
+    "T:Indirect Attack",
+    "F:NO TECHNIQUE"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5514,
+   "offset": 5534,
+   "answers": [
+    "contra",
+    "T:Simultaneous Counterattack",
+    "F:TURNING KICKS",
+    "K:Dwi-chagi",
+    "S:Right",
+    "Z:Head",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "sanction",
+   "onset": 5748,
+   "offset": 5837,
+   "answers": [
+    "parada",
+    "P:Gam-jeom",
+    "A:Attacking the Fallen Opponent"
+   ],
+   "rows_created": 2,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 5918,
+   "offset": 5925,
+   "answers": [
+    "contra",
+    "T:Subsequent Counterattack",
+    "F:TURNING KICKS",
+    "K:Dolgae-chagi",
+    "S:Neutral",
+    "Z:Trunk",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 6126,
+   "offset": 6167,
+   "answers": [
+    "D:Dodge"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 6341,
+   "offset": 6353,
+   "answers": [
+    "D:Cut",
+    "F:PUNCHES",
+    "S:Right",
+    "R:Score"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7011,
+   "offset": 7035,
+   "answers": [
+    "otra_accion",
+    "T:Correction",
+    "F:TURNING KICKS",
+    "K:Dwi-huryeo-chagi",
+    "S:Right",
+    "Z:Trunk",
+    "R:Score"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7207,
+   "offset": 7234,
+   "answers": [
+    "otra_accion",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7446,
+   "offset": 7484,
+   "answers": [
+    "K:Feint",
+    "M:Lower Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7627,
+   "offset": 7665,
+   "answers": [
+    "T:Direct Attack",
+    "F:CIRCULAR KICKS",
+    "K:Bandal-chagi",
+    "L:Rear Leg",
+    "S:Right",
+    "Z:Head",
+    "R:Foul",
+    "A:Avoiding or Delaying the Match"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 7842,
+   "offset": 7860,
+   "answers": [
+    "D:Cut",
+    "F:NO TECHNIQUE"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "stop",
+   "onset": 8019,
+   "offset": 8097,
+   "answers": [
+    "parada",
+    "P:Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8237,
+   "offset": 8274,
+   "answers": [
+    "bloqueo",
+    "K:Arm Block",
+    "S:Neutral",
+    "R:Foul",
+    "A:Grabbing or Pushing"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8432,
+   "offset": 8463,
+   "answers": [
+    "T:Direct Attack",
+    "F:PUNCHES",
+    "S:Neutral",
+    "R:Foul",
+    "A:Attacking After Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8637,
+   "offset": 8645,
+   "answers": [
+    "bloqueo",
+    "K:Arm Block",
+    "S:Neutral",
+    "R:Foul",
+    "A:Avoiding or Delaying the Match"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 8830,
+   "offset": 8851,
+   "answers": [
+    "K:Feint",
+    "M:Upper Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9047,
+   "offset": 9078,
+   "answers": [
+    "otra_accion",
+    "T:Melee",
+    "F:LINEAR KICKS",
+    "K:Mireo-chagi",
+    "L:Rear Leg",
+    "S:Neutral",
+    "Z:Head",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9226,
+   "offset": 9243,
+   "answers": [
+    "otra_accion",
+    "T:Melee",
+    "F:LINEAR KICKS",
+    "K:Huryeo-chagi",
+    "L:Front Leg",
+    "S:Neutral",
+    "Z:Head",
+    "R:Foul",
+    "A:Butting or Knee Attack"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "unknown",
+   "onset": 9423,
+   "offset": 9464,
+   "answers": [
+    "no_ident",
+    "Mot:OutOfFrame"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AKA",
+   "kind": "action",
+   "onset": 9644,
+   "offset": 9673,
+   "answers": [
+    "T:Direct Attack",
+    "F:PUNCHES",
+    "S:Right",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 409,
+   "offset": 428,
+   "answers": [
+    "T:Indirect Attack",
+    "F:TURNING KICKS",
+    "K:Dwi-huryeo-chagi",
+    "S:Left",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 639,
+   "offset": 672,
+   "answers": [
+    "T:Indirect Attack",
+    "F:PUNCHES",
+    "S:Left",
+    "R:Score"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 840,
+   "offset": 858,
+   "answers": [
+    "T:Direct Attack",
+    "F:TURNING KICKS",
+    "K:Dwi-chagi",
+    "S:Neutral",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1034,
+   "offset": 1046,
+   "answers": [
+    "T:Direct Attack",
+    "F:LINEAR KICKS",
+    "K:Naeryeo-chagi",
+    "L:Front Leg",
+    "S:Right",
+    "Z:Head",
+    "R:Score"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1245,
+   "offset": 1275,
+   "answers": [
+    "bloqueo",
+    "K:Arm Block",
+    "S:Right",
+    "R:Foul",
+    "A:Avoiding or Delaying the Match"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1421,
+   "offset": 1459,
+   "answers": [
+    "K:Feint",
+    "M:Upper Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 1634,
+   "offset": 1695,
+   "answers": [
+    "parada",
+    "P:Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 1823,
+   "offset": 1868,
+   "answers": [
+    "T:Indirect Attack",
+    "F:PUNCHES",
+    "S:Left",
+    "R:Foul",
+    "A:Kicking Below the Waist"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 2028,
+   "offset": 2145,
+   "answers": [
+    "parada",
+    "P:Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2221,
+   "offset": 2228,
+   "answers": [
+    "otra_accion",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2413,
+   "offset": 2431,
+   "answers": [
+    "D:Cut",
+    "F:TURNING KICKS",
+    "K:Dwi-chagi",
+    "S:Right",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2623,
+   "offset": 2665,
+   "answers": [
+    "D:Dodge"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 2853,
+   "offset": 2867,
+   "answers": [
+    "T:Direct Attack",
+    "F:LINEAR KICKS",
+    "K:Ap-chagi",
+    "L:Rear Leg",
+    "S:Neutral",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3024,
+   "offset": 3057,
+   "answers": [
+    "D:Dodge"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3716,
+   "offset": 3739,
+   "answers": [
+    "D:Cut",
+    "F:PUNCHES",
+    "S:Left",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 3946,
+   "offset": 3958,
+   "answers": [
+    "T:Indirect Attack",
+    "F:LINEAR KICKS",
+    "K:Mireo-chagi",
+    "L:Rear Leg",
+    "S:Right",
+    "Z:Trunk",
+    "R:Score"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4127,
+   "offset": 4168,
+   "answers": [
+    "D:Cut",
+    "F:TURNING KICKS",
+    "K:Dwi-huryeo-chagi",
+    "S:Right",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4325,
+   "offset": 4365,
+   "answers": [
+    "K:Feint",
+    "M:Lower Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4534,
+   "offset": 4574,
+   "answers": [
+    "K:Feint",
+    "M:Upper Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 4718,
+   "offset": 4728,
+   "answers": [
+    "D:Dodge"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 4949,
+   "offset": 5011,
+   "answers": [
+    "parada",
+    "P:Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5108,
+   "offset": 5122,
+   "answers": [
+    "T:Indirect Attack",
+    "F:TURNING KICKS",
+    "K:Dwi-chagi",
+    "S:Left",
+    "Z:Head",
+    "R:Foul",
+    "A:Misconduct"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5313,
+   "offset": 5329,
+   "answers": [
+    "D:Dodge"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5537,
+   "offset": 5556,
+   "answers": [
+    "K:Feint",
+    "M:Lower Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5720,
+   "offset": 5747,
+   "answers": [
+    "otra_accion",
+    "T:Melee",
+    "F:TURNING KICKS",
+    "K:Dwi-chagi",
+    "S:Left",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 5941,
+   "offset": 5979,
+   "answers": [
+    "otra_accion",
+    "T:Melee",
+    "F:TURNING KICKS",
+    "K:Dwi-chagi",
+    "S:Neutral",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 6119,
+   "offset": 6148,
+   "answers": [
+    "T:Indirect Attack",
+    "F:CIRCULAR KICKS",
+    "K:Bandal-chagi",
+    "L:Front Leg",
+    "S:Right",
+    "Z:Trunk",
+    "R:Score"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 6324,
+   "offset": 6351,
+   "answers": [
+    "otra_accion",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7010,
+   "offset": 7034,
+   "answers": [
+    "T:Indirect Attack",
+    "F:LINEAR KICKS",
+    "K:Ap-chagi",
+    "L:Front Leg",
+    "S:Left",
+    "Z:Trunk",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7218,
+   "offset": 7262,
+   "answers": [
+    "D:Cut",
+    "F:CIRCULAR KICKS",
+    "K:Bandal-chagi",
+    "L:Rear Leg",
+    "S:Right",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7452,
+   "offset": 7489,
+   "answers": [
+    "contra",
+    "T:Anticipatory Counterattack",
+    "F:CIRCULAR KICKS",
+    "K:Bandal-chagi",
+    "L:Rear Leg",
+    "S:Left",
+    "Z:Head",
+    "R:Foul",
+    "A:Attacking the Fallen Opponent"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7611,
+   "offset": 7654,
+   "answers": [
+    "otra_accion",
+    "T:Melee",
+    "F:CIRCULAR KICKS",
+    "K:Bandal-chagi",
+    "L:Front Leg",
+    "S:Left",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 7838,
+   "offset": 7850,
+   "answers": [
+    "K:Feint",
+    "M:Upper Limb"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8023,
+   "offset": 8031,
+   "answers": [
+    "otra_accion",
+    "T:Correction",
+    "F:NO TECHNIQUE"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "stop",
+   "onset": 8229,
+   "offset": 8293,
+   "answers": [
+    "parada",
+    "P:Kal-yeo"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8427,
+   "offset": 8442,
+   "answers": [
+    "contra",
+    "T:Anticipatory Counterattack",
+    "F:CIRCULAR KICKS",
+    "K:Dollyeo-chagi",
+    "L:Front Leg",
+    "S:Neutral",
+    "Z:Trunk",
+    "R:NoScore"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8611,
+   "offset": 8638,
+   "answers": [
+    "otra_accion",
+    "K:Clinch"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 8810,
+   "offset": 8855,
+   "answers": [
+    "D:Cut",
+    "F:NO TECHNIQUE"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "sanction",
+   "onset": 9040,
+   "offset": 9150,
+   "answers": [
+    "parada",
+    "P:Gam-jeom",
+    "A:Butting or Knee Attack"
+   ],
+   "rows_created": 2,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 9227,
+   "offset": 9237,
+   "answers": [
+    "T:Direct Attack",
+    "F:PUNCHES",
+    "S:Left",
+    "R:Score"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "unknown",
+   "onset": 9439,
+   "offset": 9480,
+   "answers": [
+    "no_ident",
+    "Mot:Occluded"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  },
+  {
+   "athlete": "AO",
+   "kind": "action",
+   "onset": 9617,
+   "offset": 9659,
+   "answers": [
+    "D:Cut",
+    "F:LINEAR KICKS",
+    "K:Naeryeo-chagi",
+    "L:Front Leg",
+    "S:Right",
+    "Z:No zone"
+   ],
+   "rows_created": 1,
+   "rows_renamed": 0
+  }
+ ]
+}

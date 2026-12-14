@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "id": "example-protocol",
+  "name": "Example protocol",
+  "version": 1,
+  "competitors": [
+    "Red",
+    "Blue"
+  ],
+  "rounds": {
+    "count": 3,
+    "duration_s": 120
+  },
+  "levels": [
+    {
+      "id": "action",
+      "question": "Action",
+      "options": [
+        {
+          "id": "attack",
+          "label": "Attack",
+          "role": "attack"
+        },
+        {
+          "id": "defence",
+          "label": "Defence",
+          "role": "defence"
+        },
+        {
+          "id": "feint",
+          "label": "Feint",
+          "role": "other"
+        }
+      ]
+    },
+    {
+      "id": "side",
+      "question": "Side",
+      "options": [
+        {
+          "id": "left",
+          "label": "Left"
+        },
+        {
+          "id": "right",
+          "label": "Right"
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "question": "Result",
+      "options": [
+        {
+          "id": "scored",
+          "label": "Scored"
+        },
+        {
+          "id": "not_scored",
+          "label": "Not scored"
+        }
+      ],
+      "when": {
+        "level": "action",
+        "options": [
+          "attack"
+        ]
+      }
+    }
+  ],
+  "points": {
+    "level": "result",
+    "values": {
+      "scored": 1,
+      "not_scored": 0
+    }
+  },
+  "stops": [
+    "Break"
+  ],
+  "states": {
+    "fighting": "fighting",
+    "non_fighting": "non-fighting",
+    "stoppage": "stoppage",
+    "unobservable": "unobservable"
+  },
+  "fingerprint": "4c120e4999f80532e608531dce18f4891773150a6edb0fb7b9d1e8f7d9cac4b9"
+}
